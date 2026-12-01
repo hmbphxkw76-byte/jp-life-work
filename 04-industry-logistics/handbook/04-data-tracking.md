@@ -1,7 +1,7 @@
 # 04 行业数据跟踪
 <!-- updated: 2026-11-14 | 拆分自 reports/2026-11-industry-logistics.md 附录「04 行业数据跟踪」 -->
 
-> 每季度更新一次。目的：让职业决策基于最新数据而非过时印象。
+> 每月随月更复核一次。目的：让职业决策基于最新数据而非过时印象。
 >
 > **边界**：活值查 [data/logistics_industry_indicator_registry.md](../data/logistics_industry_indicator_registry.md) #2 #3；官方统计活值 → [01-ssw-driver](../../01-ssw-driver)。
 

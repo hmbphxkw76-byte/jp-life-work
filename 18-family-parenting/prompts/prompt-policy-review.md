@@ -1,7 +1,7 @@
 # 日本 家族·育儿·人生事件 周期更新与事件触发提示词（职业就业调研型）
 
-> **用途**：运行期统一入口，覆盖月度核验轻运行 / 季度主更新 / 年度复盘 / 事件触发解读四种节拍。以官方一手来源为依据、以上一期报告与首期基线为对比锚，完成「核验 → 更新 → 建议 → 可靠性」闭环。
-> **产出**：季度 / 年度更新报告落盘 `{{OUTPUT_PATH}}`（`reports/{{YYYY-MM}}-<slug>.md`）；事件触发解读件 `reports/{{YYYY-MM}}-<slug>.md`（命名不在标准正则内时 `validate.py` 仅 WARN 不阻断，属预期）。
+> **用途**：月更复核与事件触发解读统一入口（每次月更产出当月报告，无新政策 / 修订时标注「本期无更新」）。以官方一手来源为依据、以上一期报告与首期基线为对比锚，完成「核验 → 更新 → 建议 → 可靠性」闭环。
+> **产出**：当月报告落盘 `{{OUTPUT_PATH}}`（`reports/{{YYYY-MM}}-<slug>.md` + 同名 HTML）；事件触发解读并入当月报告（命名不在标准正则内时 `validate.py` 仅 WARN 不阻断，属预期）。
 >
 > **继承声明（四层体系）**：本文件 = [通用基座](../../engine/report_templates/prompt-generic-base.md) × [监测报告通用规范](../../engine/report_templates/monitoring-common-spec.md) × [周期更新类型模板（职业就业调研型）](../../engine/report_templates/employment-research/prompt-update-template.md) × [业务专属配置](./business-config.md)。冲突时以本文件为准。
 
@@ -11,7 +11,7 @@
 
 ```
 {{CURRENT_DATE}}         = 本次执行日期，格式 YYYY-MM-DD
-{{CYCLE}}                = 月度核验 / 季度更新 / 年度复盘 / 事件触发
+{{CYCLE}}                = 月度复核 / 事件触发
 {{TRIGGER_TYPE}}         = 事件触发时填（新政策 / 修订 / 细则 / 统计发布 / 个人情况变化）
 {{PREVIOUS_REPORT_PATH}} = 上期报告路径（如无则空，仅锚定基线）
 {{BASELINE_REPORT_PATH}} = reports/{{YYYY-MM}}-<slug>.md
@@ -22,13 +22,13 @@
 
 固定值（不填，读自业务配置第一节）：`{{REGION}}`、`{{TOPIC}}`、`{{FRESHNESS_PRIORITY}}`、`{{SOURCE_LANGUAGE_RULE}}`、`{{REPO_RAW_URL_BASE}}`。
 
-**任务目标**：完成「核验 → 更新 → 建议 → 可靠性」闭环；新政策先登记发布与生效日期、官方 URL 后才可进入解读；征求意见稿登记但标注「非最终文本，以正式发布为准」；无触发时不启动新解读，台账标注「截至 {{CURRENT_DATE}} 无更新」。
+**任务目标**：完成「核验 → 更新 → 建议 → 可靠性」闭环；新政策先登记发布与生效日期、官方 URL 后才可进入解读；征求意见稿登记但标注「非最终文本，以正式发布为准」；月更时产出当月报告（无新政策 / 修订时正文标注「本期无更新」），台账同步标注。
 
 ---
 
 ## 一、节拍与触发
 
-三档节拍 + 事件触发见[周期更新类型模板第一节](../../engine/report_templates/employment-research/prompt-update-template.md)。业务触发器清单（`事件 → 受影响模块`）见[业务配置第七节](./business-config.md）：
+月更必出 + 事件触发见[周期更新类型模板第一节](../../engine/report_templates/employment-research/prompt-update-template.md)。业务触发器清单（`事件 → 受影响模块`）见[业务配置第七节](./business-config.md）：
 
 ```
 - 家族滞在 扶养人资格 / 扶养审查口径变化 → 带同模块
@@ -81,9 +81,9 @@
 
 ## 七、渲染与交付
 
-- 交付格式：md 源稿；季度 / 年度报告含顶部九锚点导航（`.report-nav`），`.nav-url` = `{{REPO_RAW_URL_BASE}}` + `/reports/{本期文件名}`。
+- 交付格式：md 源稿；月度报告含顶部九锚点导航（`.report-nav`），`.nav-url` = `{{REPO_RAW_URL_BASE}}` + `/reports/{本期文件名}`。
 - HTML 须通过 `lint_reports.py` 标签配对校验。
-- 基线报告常驻 `reports/` 顶层不归档；解读件按保留策略执行（年度复盘保留 5 期，超出移入 `reports/archives/`）。
+- 基线报告常驻 `reports/` 顶层不归档；月度报告保留近 18 个自然月（由 `report_cycles.py` 按 overrides 强制识别），超出移入 `reports/archives/`。
 
 ## 八、质量自检（通用清单之外的本主题专属项）
 
@@ -108,3 +108,4 @@
 | 版本 | 日期 | 变更 | 说明 |
 |---|---|---|---|
 | v1.0 | 2026-11-14 | 初始版本 | 依职业就业调研型周期更新模板实例化；承接家族·育儿触发器与模块更新要点 |
+| v1.1 | 2026-12-01 | 节拍统一 | 月更必出：每月产出当月报告；事件触发解读并入当月报告；「月度核验轻运行 / 季度更新 / 年度复盘」旧节拍废止 |

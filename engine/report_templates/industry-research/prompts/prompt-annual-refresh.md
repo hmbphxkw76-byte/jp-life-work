@@ -1,9 +1,9 @@
-# {{REGION}} · {{TOPIC}} · 年度刷新提示词（行业深度研究型 · 泛用版）
+# {{REGION}} · {{TOPIC}} · 月度更新提示词（行业深度研究型 · 泛用版）
 
-> **用途**：每年固定窗口对行业全景做全量刷新；重大结构性事件触发器命中时提前插刷对应模块。泛用版业务提示词：建新业务线时复制本文件至 `{TOPIC_DIR}/prompts/`，替换变量与 TODO 后即可运行。
-> **产出**：刷新版报告落盘 `{{OUTPUT_PATH}}`（`reports/{{YYYY-MM}}-<slug>.md`）；插刷件 `reports/{{YYYY-MM-DD}}-<主题>.md`（由 `compliance_check.py` 按事件件（event）识别，validate 对非月度正则仅 WARN 不阻断，属预期）。
+> **用途**：按月更必出产出当月报告：逐节对照更新，无实质更新时正文标注「本期无更新」；重大结构性事件触发器命中时提前刷新对应模块并并入当月报告。泛用版业务提示词：建新业务线时复制本文件至 `{TOPIC_DIR}/prompts/`，替换变量与 TODO 后即可运行。
+> **产出**：刷新版报告落盘 `{{OUTPUT_PATH}}`（`reports/{{YYYY-MM}}-<slug>.md`）；事件触发解读并入当月报告，不另出插刷件。
 >
-> **继承声明（四层体系）**：本文件 = [通用基座](../../engine/report_templates/prompt-generic-base.md) × [监测报告通用规范](../../engine/report_templates/monitoring-common-spec.md) × [年度刷新类型模板（行业深度研究型）](../../engine/report_templates/industry-research/prompt-annual-refresh-template.md) × 业务专属配置（实例化后为 `./business-config.md`；泛用版暂缺，业务项以 TODO 标注）。冲突时以业务提示词（即本文件实例化版）为准。
+> **继承声明（四层体系）**：本文件 = [通用基座](../../engine/report_templates/prompt-generic-base.md) × [监测报告通用规范](../../engine/report_templates/monitoring-common-spec.md) × [月度更新类型模板（行业深度研究型）](../../engine/report_templates/industry-research/prompt-annual-refresh-template.md) × 业务专属配置（实例化后为 `./business-config.md`；泛用版暂缺，业务项以 TODO 标注）。冲突时以业务提示词（即本文件实例化版）为准。
 
 ---
 
@@ -12,20 +12,20 @@
 ```
 {{REGION}} / {{TOPIC}}    = 固定值，见实例化后的 business-config.md
 {{CURRENT_DATE}}          = 本次执行日期，格式 YYYY-MM-DD
-{{PREVIOUS_REPORT_PATH}}  = 上一年度刷新版路径（首年刷新时为空，仅锚定基线）
+{{PREVIOUS_REPORT_PATH}}  = 上一期月度报告路径（首月为空，仅锚定基线）
 {{BASELINE_REPORT_PATH}}  = reports/{{YYYY-MM}}-<slug>.md
 {{REGISTRY_PATH}}         = data/（TODO：边界档案文件名）
 {{OUTPUT_PATH}}           = reports/{{YYYY-MM}}-<slug>.md
 {{REPORT_VERSION}}        = 本次版本号，格式 vYYYY.MM.DD
 ```
 
-**任务目标**：完成「口径复核 → 数据刷新 → 格局更新 → 趋势复判」闭环；上年趋势判断逐条对照实际进展（命中 / 部分命中 / 未命中），复判结论与依据并列，**上年判断原文保留不删除**；九节结构与基线逐字一致；继承已修正事实清单；无触发且窗口未到时不启动，不得虚构变化。
+**任务目标**：完成「口径复核 → 数据刷新 → 格局更新 → 趋势复判」闭环；上年趋势判断逐条对照实际进展（命中 / 部分命中 / 未命中），复判结论与依据并列，**上年判断原文保留不删除**；九节结构与基线逐字一致；继承已修正事实清单；无实质更新时如实标注「本期无更新」，不得虚构变化。
 
 ---
 
 ## 一、节拍与触发
 
-年度刷新 + 重大事件插刷设计见[年度刷新类型模板第一节](../../engine/report_templates/industry-research/prompt-annual-refresh-template.md)；插刷触发器清单（TODO：重大并购 / 监管重构 / 技术代际切换等 `事件 → 受影响模块`）由业务配置维护。
+月度更新 + 重大事件插刷设计见[月度更新类型模板第一节](../../engine/report_templates/industry-research/prompt-annual-refresh-template.md)；插刷触发器清单（TODO：重大并购 / 监管重构 / 技术代际切换等 `事件 → 受影响模块`）由业务配置维护。
 
 ## 二、项目专属硬性约束
 
@@ -64,3 +64,4 @@
 | 版本 | 日期 | 变更 | 说明 |
 |---|---|---|---|
 | v1.0 | 2026-11-13 | 初始版本 | 从 business-prompt-scaffold.md 拆出独立泛用版年度刷新提示词 |
+| v1.1 | 2026-12-01 | 节拍统一 | 月更必出：每月产出当月报告；原「年度刷新」节拍废止 |

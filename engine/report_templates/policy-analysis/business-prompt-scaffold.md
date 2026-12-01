@@ -8,7 +8,7 @@
 
 1. 建目录：`{TOPIC_DIR}/` 下建 `prompts/`、`data/`、`reports/`。
 2. 撰写 `business-config.md`：按第二节清单逐项实例化。
-3. 复制第三节 → `prompts/prompt-baseline-setup.md`；复制第四节 → `prompts/prompt-policy-review.md`（事件触发解读 + 年度台账复盘统一入口）。
+3. 复制第三节 → `prompts/prompt-baseline-setup.md`；复制第四节 → `prompts/prompt-policy-review.md`（月更复核 + 事件触发解读统一入口）。
 4. 替换变量区、删除 TODO 指引、补齐业务链接与固化锚。
 5. 首期运行基线提示词，建立政策台账与基线锚。
 
