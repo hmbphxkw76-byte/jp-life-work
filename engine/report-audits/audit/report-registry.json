@@ -1,7 +1,7 @@
 {
   "version": "v1.4",
-  "generated": "2026-11-24",
-  "count": 21,
+  "generated": "2026-12-01",
+  "count": 27,
   "reports": [
     {
       "report": "00-decision-hub/reports/2026-11-decision-hub.md",
@@ -17,6 +17,21 @@
       "audit_id": "AUD-202611-014",
       "audit_state": "audited",
       "finalized_at": "2026-11-21T15:37:59+00:00"
+    },
+    {
+      "report": "00-decision-hub/reports/2026-12-decision-hub.md",
+      "topic": "00-decision-hub",
+      "topic_slug": "decision-hub",
+      "period": "2026-12",
+      "slug": "decision-hub",
+      "type_id": "employment-research",
+      "md": "00-decision-hub/reports/2026-12-decision-hub.md",
+      "html": "00-decision-hub/reports/2026-12-decision-hub.html",
+      "content_hash": "sha256:d08324975a64cf029b5d76dec7757faa9edb3dc8c0d03a04bd895e8675ff8a9d",
+      "html_hash": "sha256:6ca8b48b54517363194c55ae37a11f54546217990ea5718d52e38fba9836b8d7",
+      "audit_id": "AUD-202612-007",
+      "audit_state": "audited",
+      "finalized_at": "2026-12-01T05:33:03+00:00"
     },
     {
       "report": "01-ssw-driver/reports/2026-11-ssw-driver.md",
@@ -79,6 +94,21 @@
       "finalized_at": "2026-11-21T13:59:13+00:00"
     },
     {
+      "report": "04-industry-logistics/reports/2026-12-industry-logistics.md",
+      "topic": "04-industry-logistics",
+      "topic_slug": "industry-logistics",
+      "period": "2026-12",
+      "slug": "industry-logistics",
+      "type_id": "industry-research",
+      "md": "04-industry-logistics/reports/2026-12-industry-logistics.md",
+      "html": "04-industry-logistics/reports/2026-12-industry-logistics.html",
+      "content_hash": "sha256:313b0820c28585f4a22e93bda9b6229b34df14a6278375e4da0a398d7d9e5fba",
+      "html_hash": "sha256:66d4d72d67f2b4765d39b0a8cb3dfdee5a570ce29ed89b112ed70bd986af9813",
+      "audit_id": "AUD-202612-003",
+      "audit_state": "audited",
+      "finalized_at": "2026-12-01T04:47:11+00:00"
+    },
+    {
       "report": "05-industry-autonomous/reports/2026-11-industry-autonomous.md",
       "topic": "05-industry-autonomous",
       "topic_slug": "industry-autonomous",
@@ -94,6 +124,21 @@
       "finalized_at": "2026-11-21T13:59:26+00:00"
     },
     {
+      "report": "05-industry-autonomous/reports/2026-12-industry-autonomous.md",
+      "topic": "05-industry-autonomous",
+      "topic_slug": "industry-autonomous",
+      "period": "2026-12",
+      "slug": "industry-autonomous",
+      "type_id": "industry-research",
+      "md": "05-industry-autonomous/reports/2026-12-industry-autonomous.md",
+      "html": "05-industry-autonomous/reports/2026-12-industry-autonomous.html",
+      "content_hash": "sha256:0f280b4ad42d858ae122ae34e0c9a3569380bc12553191fb72afad676aa4fb94",
+      "html_hash": "sha256:99b9ec5b8d4b3d12dc496db73a44bd1a95e4fc6cbb88b3e4442bb885973f25b2",
+      "audit_id": "AUD-202612-004",
+      "audit_state": "audited",
+      "finalized_at": "2026-12-01T04:48:24+00:00"
+    },
+    {
       "report": "06-industry-technology/reports/2026-11-industry-technology.md",
       "topic": "06-industry-technology",
       "topic_slug": "industry-technology",
@@ -107,6 +152,21 @@
       "audit_id": "AUD-202611-007",
       "audit_state": "audited",
       "finalized_at": "2026-11-21T13:59:26+00:00"
+    },
+    {
+      "report": "06-industry-technology/reports/2026-12-industry-technology.md",
+      "topic": "06-industry-technology",
+      "topic_slug": "industry-technology",
+      "period": "2026-12",
+      "slug": "industry-technology",
+      "type_id": "industry-research",
+      "md": "06-industry-technology/reports/2026-12-industry-technology.md",
+      "html": "06-industry-technology/reports/2026-12-industry-technology.html",
+      "content_hash": "sha256:326dfe31cb30a3f3372c3661b29e69371456d6c7b3579a5a1844d23669334179",
+      "html_hash": "sha256:69fa7fec3993ca927787fb660fdd6d1e4ac12738cd1c706ea574abd5acf591ab",
+      "audit_id": "AUD-202612-005",
+      "audit_state": "audited",
+      "finalized_at": "2026-12-01T04:48:53+00:00"
     },
     {
       "report": "07-economy-finance/reports/2026-11-economy-finance.md",
@@ -214,6 +274,21 @@
       "finalized_at": "2026-11-21T16:59:42+00:00"
     },
     {
+      "report": "13-regional-info/reports/2026-12-regional-info.md",
+      "topic": "13-regional-info",
+      "topic_slug": "regional-info",
+      "period": "2026-12",
+      "slug": "regional-info",
+      "type_id": "market-monitoring",
+      "md": "13-regional-info/reports/2026-12-regional-info.md",
+      "html": "13-regional-info/reports/2026-12-regional-info.html",
+      "content_hash": "sha256:dc1788ca53e364ff112854ce646d2aba1a40f1019174c76c39d079194dff189d",
+      "html_hash": "sha256:76df42f887a1b39c5ca112945820a4f34788191dae6103bea8f2868aefc2aad7",
+      "audit_id": "AUD-202612-001",
+      "audit_state": "audited",
+      "finalized_at": "2026-12-01T03:12:44+00:00"
+    },
+    {
       "report": "14-life-operations/reports/2026-11-life-operations.md",
       "topic": "14-life-operations",
       "topic_slug": "life-operations",
@@ -302,6 +377,21 @@
       "audit_id": "AUD-202611-005",
       "audit_state": "audited",
       "finalized_at": "2026-11-21T15:38:06+00:00"
+    },
+    {
+      "report": "19-safety-disaster/reports/2026-12-safety-disaster.md",
+      "topic": "19-safety-disaster",
+      "topic_slug": "safety-disaster",
+      "period": "2026-12",
+      "slug": "safety-disaster",
+      "type_id": "market-monitoring",
+      "md": "19-safety-disaster/reports/2026-12-safety-disaster.md",
+      "html": "19-safety-disaster/reports/2026-12-safety-disaster.html",
+      "content_hash": "sha256:ba61cde16287bdff2e03242a01e6a86fee03a653681279c8d7777bdf16751a40",
+      "html_hash": "sha256:032bb4c74455391b35711c230f889266bc2f7985ad72577fa5b3ba6af3a5c906",
+      "audit_id": "AUD-202612-006",
+      "audit_state": "audited",
+      "finalized_at": "2026-12-01T04:49:25+00:00"
     },
     {
       "report": "20-overseas-china/reports/2026-11-overseas-china.md",

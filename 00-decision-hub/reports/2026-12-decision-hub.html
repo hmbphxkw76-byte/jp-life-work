@@ -1,0 +1,1514 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="赴日决策仪表盘｜职业就业调研型 2026-12 报告：一、执行摘要（五问结论速览）、二、问题 1：去不去（值不值）、三、问题 2：能不能去（门槛）、四、问题 3：怎么去（路径）">
+<meta name="keywords" content="赴日决策仪表盘,职业就业调研型,2026-12,日本,在留,特定技能,一、执行摘要（五问结论速览）,二、问题 1：去不去（值不值）,三、问题 2：能不能去（门槛）,四、问题 3：怎么去（路径）,五、问题 4：去哪（定居地）,六、问题 5：最坏怎么办（退出）">
+<meta name="report-period" content="2026-12">
+<meta name="report-cycle" content="季度">
+<meta name="report-diff" content="prev=2026-11;new=3;mod=15;del=17">
+<title>赴日决策仪表盘 · 2026-12 季度复核报告</title>
+<style>
+:root{
+  --radius-sm:8px; --radius:12px; --radius-lg:16px;
+  --shadow:0 1px 3px rgba(20,40,70,.06); --shadow-md:0 4px 14px rgba(20,40,70,.09);
+  --font-sans:"Microsoft YaHei","PingFang SC","Segoe UI",Arial,sans-serif;
+  --font-mono:"SFMono-Regular",Consolas,"Liberation Mono",monospace;
+  --focus-ring:0 0 0 3px rgba(63,111,176,.35);
+  --bg:#f4f6f9; --card:#ffffff; --ink:#15202b; --ink2:#465667; --ink3:#657180;
+  --line:#e1e7ee; --line2:#eef2f6;
+  --navy:#16324f; --navy2:#2f5597; --blue:#3f6fb0; --blue-l:#eaf1fa;
+  --red:#a83224; --red-d:#822116; --red-l:#fbece8;
+  --pre:#b8541c; --pre-l:#fdf1e4;
+  --green:#1c7444; --green-l:#eaf5ef;
+  --amber:#956612; --amber-l:#fdf4e2;
+  --gray:#646f7b; --gray-l:#eff2f4;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{font-family:var(--font-sans);background:var(--bg);color:var(--ink);line-height:1.76;font-size:14.5px}
+a{color:var(--navy2);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px 68px}
+
+/* ── 跳转链接 / 焦点环 ── */
+.skip-link{position:absolute;left:12px;top:-48px;z-index:100;background:var(--navy);
+  color:#fff;padding:8px 16px;border-radius:0 0 8px 8px;font-size:12.5px;transition:top .15s ease}
+.skip-link:focus{top:0;color:#fff;text-decoration:none}
+:focus-visible{outline:none;box-shadow:var(--focus-ring)}
+
+/* ── 已审计徽章 ── */
+.audit-badge{display:inline-flex;align-items:center;gap:10px;flex-wrap:wrap;
+  background:var(--green-l);border:1px solid var(--green);border-radius:10px;
+  padding:8px 14px;margin:0 0 14px;font-size:12.5px;color:var(--green)}
+.audit-badge .audit-seal{font-weight:700;white-space:nowrap}
+.audit-badge .audit-meta{color:var(--ink2)}
+
+/* ── 题头 Hero（分层：navy 标题带 + 浅色 meta 面板） ── */
+.hero{margin-bottom:20px}
+.hero .wrap{padding-bottom:0}
+.hero-band{background:linear-gradient(128deg,#0f2338 0%,#16324f 52%,#2f5597 100%);color:#fff;
+  padding:14px 0 12px;border-radius:0 0 14px 14px}
+.hero-top{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.hero-band .eyebrow{font-size:10.5px;letter-spacing:2px;color:rgba(255,255,255,.62);text-transform:uppercase}
+.hero-band h1{font-size:21px;font-weight:700;letter-spacing:.3px;margin:5px 0 0;line-height:1.3}
+.hero-band .tags{display:flex;flex-wrap:wrap;gap:6px}
+.hero-band .tag{display:inline-block;background:rgba(255,255,255,.11);border:1px solid rgba(255,255,255,.2);
+  border-radius:14px;padding:1px 10px;font-size:11px}
+.hero-panel{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;
+  background:var(--card);border:1px solid var(--line);border-radius:12px;
+  padding:8px 12px;margin-top:8px;box-shadow:var(--shadow)}
+.meta-grid{flex:1 1 0;min-width:0;column-count:2;column-gap:20px;
+  font-size:11.4px;line-height:1.45;color:var(--ink2)}
+.meta-grid .meta-item{break-inside:avoid;margin:0 0 2px;min-width:0;overflow-wrap:anywhere}
+.meta-grid .meta-item b{color:var(--navy)}
+.hero-panel .audit-badge{margin:0;flex:0 0 300px;font-size:12px;padding:6px 12px}
+@media (max-width:900px){
+  .hero-panel{flex-direction:column;align-items:stretch}
+  .hero-panel .audit-badge{flex:1 1 auto}
+  .meta-grid{column-count:1}
+}
+
+/* ── 报告导航（sticky） ── */
+.report-nav{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.96);
+  border-bottom:1px solid var(--line);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);
+  margin-bottom:26px}
+.report-nav .wrap{padding-top:10px;padding-bottom:10px}
+.nav-url{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;font-size:11.5px;
+  line-height:1.6;color:var(--ink3);padding-bottom:6px;margin-bottom:6px;
+  border-bottom:1px dashed var(--line)}
+.nav-url-label{font-weight:700;color:var(--ink2);white-space:nowrap}
+.nav-url a{color:var(--blue);word-break:break-all}
+.nav-tabs{display:flex;flex-wrap:wrap;gap:6px}
+.nav-tabs a{color:var(--ink2);font-size:12.5px;padding:5px 10px;border-radius:6px;
+  transition:background .15s ease,color .15s ease}
+.nav-tabs a:hover{background:var(--blue-l);color:var(--blue)}
+
+/* ── 跨月对比工具条 ── */
+.diff-bar{display:flex;flex-wrap:wrap;align-items:center;gap:8px;
+  margin-top:8px;padding-top:8px;border-top:1px dashed var(--line);
+  font-size:12px;color:var(--ink3)}
+.diff-bar .diff-summary{flex:1;min-width:200px;line-height:1.6}
+.diff-bar .diff-summary b{color:var(--navy)}
+.diff-toggle{font-size:12px;border:1px solid var(--line);background:#fff;border-radius:7px;
+  padding:4px 11px;cursor:pointer;color:var(--navy2);font-family:inherit}
+.diff-toggle:hover{border-color:var(--blue)}
+
+/* ── 正文 ── */
+h2.sec{font-size:20px;color:var(--navy);margin:44px 0 4px;padding-left:12px;
+  border-left:4px solid var(--navy2);font-weight:700;scroll-margin-top:110px}
+h3{font-size:15.5px;color:var(--navy);margin:22px 0 8px;font-weight:700}
+h4{font-size:14px;color:var(--navy);margin:16px 0 6px;font-weight:700}
+p{margin:0 0 12px}
+ul,ol{padding-left:22px;margin:8px 0 14px}
+li{margin-bottom:6px}
+hr{border:0;border-top:1px solid var(--line);margin:26px 0}
+strong{color:var(--ink)}
+code{background:#f6f8fa;padding:2px 5px;border-radius:4px;font-family:var(--font-mono);font-size:12.5px}
+pre{background:#f6f8fa;padding:12px 14px;border-radius:8px;overflow-x:auto;margin:10px 0 16px}
+pre code{background:none;padding:0;font-size:12.3px;line-height:1.65}
+blockquote{border-left:4px solid var(--navy2);background:var(--blue-l);
+  padding:12px 16px;border-radius:0 8px 8px 0;margin:12px 0;color:var(--ink2)}
+blockquote p:last-child{margin-bottom:0}
+.lead{color:var(--ink2);font-size:13.8px;margin:6px 0 14px}
+
+/* ── 表格 ── */
+table{width:100%;border-collapse:collapse;font-size:12.6px;background:var(--card);
+  border-radius:8px;overflow:hidden;margin:12px 0 16px}
+th{background:var(--navy);color:#fff;padding:8px 10px;text-align:left;font-weight:600;
+  font-size:12px;vertical-align:bottom}
+td{padding:7px 10px;border-bottom:1px solid var(--line2);vertical-align:top;line-height:1.62}
+tbody tr:nth-child(even) td{background:#fafbfd}
+tbody tr:hover td{background:var(--blue-l)}
+td.num{font-variant-numeric:tabular-nums}
+
+/* ── 信息卡 / 注释 ── */
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;
+  padding:18px 20px;margin:14px 0;box-shadow:var(--shadow)}
+.card h3:first-child{margin-top:0}
+.note{background:var(--amber-l);border-left:4px solid var(--amber);padding:10px 14px;
+  border-radius:0 7px 7px 0;font-size:12.9px;margin:12px 0}
+.note.gap{background:var(--gray-l);border-left-color:var(--gray)}
+.note.check{background:var(--green-l);border-left-color:var(--green)}
+.note.correct{background:var(--red-l);border-left-color:var(--red)}
+.note.preline{background:var(--pre-l);border-left-color:var(--pre)}
+
+/* ── 差异高亮（跨月对比） ── */
+.diff-badge{display:inline-block;font-size:10.5px;font-weight:700;line-height:1;
+  border-radius:3px;padding:2px 6px;margin-right:6px;vertical-align:middle;white-space:nowrap}
+.diff-block{border-radius:6px;padding:4px 8px;margin:4px -8px}
+.diff-new{background:var(--green-l);box-shadow:inset 3px 0 0 var(--green)}
+.diff-new .diff-badge{background:var(--green);color:#fff}
+.diff-mod{background:var(--amber-l);box-shadow:inset 3px 0 0 var(--amber)}
+.diff-mod .diff-badge{background:var(--amber);color:#fff}
+.diff-del-group{margin:6px 0;border:1px dashed var(--line);border-radius:6px;background:#fbfcfe}
+.diff-del-group>summary{cursor:pointer;font-size:12px;color:var(--ink3);
+  padding:6px 10px;user-select:none;list-style:none}
+.diff-del-group>summary::-webkit-details-marker{display:none}
+.diff-del-group>summary::before{content:"▸ ";color:var(--gray)}
+.diff-del-group[open]>summary::before{content:"▾ "}
+.diff-del-group .diff-del-body{padding:2px 8px 8px;color:var(--ink3)}
+.diff-del-group .diff-del-body s,.diff-del-group .diff-del-body del{color:var(--red)}
+.diff-del-group .diff-badge{background:var(--gray-l);color:var(--gray)}
+/* 隐藏更新标记：对照阅读模式 */
+main.hide-diff .diff-badge{display:none}
+main.hide-diff .diff-block{background:none;box-shadow:none;padding:0;margin:0}
+main.hide-diff .diff-del-group{display:none}
+
+/* ── 页脚 ── */
+.footer{font-size:11.4px;color:var(--ink3);text-align:center;margin-top:22px;line-height:1.9}
+.footer .backlinks{margin-top:8px}
+.footer .backlinks a{margin:0 8px}
+
+/* ── 响应式 ── */
+@media(max-width:760px){
+  .hero{padding:30px 20px;border-radius:0 0 14px 14px}
+  .hero h1{font-size:21px}
+  .wrap{padding:0 14px 46px}
+  td,th{padding:6px 7px;font-size:11.7px}
+  h2.sec{font-size:17.5px}
+}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main-content">跳转到主要内容</a>
+<header class="hero" role="banner" aria-label="报告题头">
+  <div class="hero-band">
+    <div class="wrap">
+      <div class="hero-top">
+        <div class="eyebrow">赴日决策仪表盘 · 职业就业调研型</div>
+        <div class="tags"><span class="tag">2026-12</span><span class="tag">职业就业调研型</span></div>
+      </div>
+      <h1>赴日决策仪表盘 · 2026-12 季度复核报告</h1>
+    </div>
+  </div>
+  <div class="wrap">
+    <div class="hero-panel">
+      <div class="meta-grid"><div class="meta-item"><b>免责声明</b>：本报告为信息整理与条件化建议，不构成法律意见或税务意见；重大决策请咨询执业法律 / 税务专业人士。</div><div class="meta-item"><b>版本</b>：v2026.12.01（2026-12 季度复核）</div><div class="meta-item"><b>数据基准日</b>：2026-12-01</div><div class="meta-item"><b>主题类型</b>：职业就业调研型（employment-research）· 跨主题综合层</div><div class="meta-item"><b>受众定位</b>：本人（拟通过特定技能签证赴日从事货运司机工作）的决策支持层</div><div class="meta-item"><b>来源规则</b>：本主题不新增一手来源，全部结论引用 01–20 主题报告 / 登记册；每个结论附「（来源：主题 NN · 报告期）」标注，本期来源主题报告期以 2026-11 为主、13-regional-info 为 2026-12</div></div>
+      <div class="audit-badge" role="status" aria-label="已审计报告"><span class="audit-seal">✓ 已审计</span><span class="audit-meta">审计编号 AUD-202612-007｜终审通过：2026-12-01｜内容指纹 d08324975a64cf029b5｜依据《审计报告标准化管理体系》v1.4</span></div>
+    </div>
+  </div>
+</header>
+<nav class="report-nav" aria-label="报告导航">
+  <div class="wrap">
+    <div class="nav-url">
+      <span class="nav-url-label">报告路径</span>
+      <a href="2026-12-decision-hub.html">00-decision-hub/reports/2026-12-decision-hub.html</a>
+    </div>
+    <div class="nav-tabs"><a href="#s1">一、执行摘要（五问结论速览）</a><a href="#s2">二、问题 1：去不去（值不值）</a><a href="#s3">三、问题 2：能不能去（门槛）</a><a href="#s4">四、问题 3：怎么去（路径）</a><a href="#s5">五、问题 4：去哪（定居地）</a><a href="#s6">六、问题 5：最坏怎么办（退出）</a><a href="#s7">七、暴露的缺失清单</a><a href="#s8">八、数据可靠性与局限说明</a><a href="#s9">置信度标注</a><a href="#s10">九、参考来源清单</a><a href="#s11">自动验证结果</a></div>
+    <div class="diff-bar"><span class="diff-summary">2026-12 期与 2026-11 期对比：新增 3 处、修改 15 处、删除 17 处，未变更 169 处。</span><button class="diff-toggle" id="tg-diff">隐藏更新标记</button><button class="diff-toggle" id="tg-del">展开全部删除</button></div>
+  </div>
+</nav>
+<main class="wrap" id="main-content" role="main" aria-label="报告正文">
+<h2 id="s1" class="sec">一、执行摘要（五问结论速览）</h2><h3 id="_2">数据变更摘要</h3><details class="diff-del-group"><summary>已更新 · 删除 1 处（点击展开）</summary><p><strong>本版为 2026-11-17 月度核验</strong>（上一版基准 2026-11-16）：逐项复核 01–20 报告与登记册，命中以下实质更新；无更新项不虚构变化。</p></details><div class="diff-block diff-new"><span class="diff-badge">已更新 · 新增</span><p><strong>本版为 2026-12-01 季度末复核</strong>（上一版 2026-11-17）：按业务配置第三节重估五问判定、暴露缺失、更新触发器状态与件套。本期来源主题中仅 <strong>13-regional-info 更新至 2026-12 期</strong>（核验型轻运行，登记册 #1–#4 仍待基线确立）；01–20 其余主题最新仍为 2026-11 期，本期沿用并注明。无更新项不虚构变化。</p></div><details class="diff-del-group"><summary>已更新 · 删除 1 处（点击展开）</summary><table class="fixed">
+<thead>
+<tr>
+<th scope="col" style="width:25%">#</th>
+<th scope="col" style="width:25%">变更</th>
+<th scope="col" style="width:25%">主题</th>
+<th scope="col" style="width:25%">影响问题</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>100 日元中间价 2026-11-17 新发布 <strong>4.1982 元</strong>；CPI 综合指数首个基线 <strong>102.2</strong>（2026 年 9 月分，+2.1%）</td>
+<td>来源：01 / 07</td>
+<td>1 / 4 / 5</td>
+</tr>
+<tr>
+<td>2</td>
+<td>最低賃金口径澄清：2025 年度官方全国加重平均 <strong>1,121 円</strong>（1,118 円为目安值）；厚生年金个人负担 <strong>9.15%</strong> 可溯源</td>
+<td>来源：07</td>
+<td>1 / 5</td>
+</tr>
+<tr>
+<td>3</td>
+<td>L4／L5 无方向盘车辆统一认证标准修订启动（2026-12 生产车辆起适用）</td>
+<td>来源：01 / 05</td>
+<td>1</td>
+</tr>
+<tr>
+<td>4</td>
+<td>2026-12 JLPT 全等级报名截止前满员，官方引导转 JFT-Basic；JLPT 成绩自 2025-12 起附加 CEFR 参考表示</td>
+<td>来源：01 / 11</td>
+<td>2</td>
+</tr>
+<tr>
+<td>5</td>
+<td>高额疗养费令和 8 年 8 月改革落地（年间上限；示例 100 万治疗自付约 9.3 万）；纸健康保险证 2025-12-01 有效期满</td>
+<td>来源：12 / 15</td>
+<td>4 / 5</td>
+</tr>
+<tr>
+<td>6</td>
+<td>永住取消事由更正为入管法第 22 条の 4 第 1 項<strong>第 8 号 / 第 9 号</strong>（<strong>无「3 年」门槛</strong>）</td>
+<td>来源：08 / 16</td>
+<td>5</td>
+</tr>
+<tr>
+<td>8</td>
+<td>家族滞在证明清单核验到可执行粒度；出産育児一時金核验为<strong>原則 50 万円</strong>；新生防災気象情報 2026-05-29 運用開始；14 登记册补入国保「子ども・子育て支援金分」</td>
+<td>18 / 15 / 19 / 14</td>
+<td>3 / 4 / 5</td>
+</tr>
+</tbody>
+</table></details><div class="diff-block diff-new"><span class="diff-badge">已更新 · 新增</span><table class="fixed">
+<thead>
+<tr>
+<th scope="col" style="width:25%">#</th>
+<th scope="col" style="width:25%">变更</th>
+<th scope="col" style="width:25%">主题</th>
+<th scope="col" style="width:25%">影响问题</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>13-regional-info 发布 2026-12 期（数据基准 2026-12-01）：核验型轻运行，<strong>本期无新发布 / 新口径</strong>；多语言防灾情报入口 2026-12-01 复核可访问；登记册 4 项活值无更新</td>
+<td>来源：13</td>
+<td>4</td>
+</tr>
+<tr>
+<td>2</td>
+<td>决策度量追加<strong>首份</strong>历史快照（2026-12；此前无历史文件）：指标收敛率 21%、五问判定率 0%、缺失 16 条、决策变化 4 次；跨月趋势需 ≥2 期，<strong>暂不可用</strong></td>
+<td>来源：00 登记册 4.3 / decision_metrics</td>
+<td>全部</td>
+</tr>
+<tr>
+<td>3</td>
+<td>未闭环事项：9 个模块、8 条未闭环条目全部临近截止 <strong>2026-12-31</strong>（08/09/14/15/16/17/18/19/20）；截止前须逐条闭环或转下期</td>
+<td>来源：pending_verification</td>
+<td>2 / 3 / 5</td>
+</tr>
+<tr>
+<td>4</td>
+<td>缺失清单期限评估：P1 两项（08 不许可救济 / 09 仮放免救济）期限 2026-12-31 <strong>尚未到期、本期复核仍未闭环</strong>（官方深链未取得）；P2 类别级补漏窗口 2026-12-01 到期，系统未闭条目 0（pending-p2.json，2026-11-22）</td>
+<td>来源：本主题登记册 / pending-p2</td>
+<td>2 / 5</td>
+</tr>
+</tbody>
+</table></div><details class="diff-del-group"><summary>已更新 · 删除 1 处（点击展开）</summary><p><strong>五问判定汇总</strong>：是 0 / 否 0 / 待定 5 → 决策暂缓或做条件化安排。</p></details><div class="diff-block diff-mod"><span class="diff-badge">已更新 · 修改</span><p><strong>五问判定汇总</strong>：是 0 / 否 0 / 待定 5 → 决策暂缓或做条件化安排。五问逐项重估均维持「待定」，无判定变化（依据见第二至六节；未发生需记入决策日志的状态变化）。</p></div><h3 id="_3">五问结论速览</h3><details class="diff-del-group"><summary>已更新 · 删除 1 处（点击展开）</summary><table class="fixed">
+<thead>
+<tr>
+<th scope="col" style="width:16%">#</th>
+<th scope="col" style="width:16%">决策问题</th>
+<th scope="col" style="width:16%">结论</th>
+<th scope="col" style="width:16%">依据（摘要）</th>
+<th scope="col" style="width:16%">置信度</th>
+<th scope="col" style="width:20%">缺失</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>去不去（值不值）</td>
+<td><strong>待定</strong></td>
+<td>窗口已开（充足率 3.8%）、收入高于全产业均值；缺个人资金 / 时间窗，且「中国同岗到手」仅有行业年均工资口径</td>
+<td>C2</td>
+<td>个人参数；同岗到手口径 （来源：主题 01–20 综合 · 报告期 2026-11）</td>
+</tr>
+<tr>
+<td>2</td>
+<td>能不能去（门槛）</td>
+<td><strong>待定</strong></td>
+<td>四关明确（在留 / 考试 / 驾照 / 日语）；驾照转换成功率低、中国大陆无考点；个人驾照类别未记录</td>
+<td>C2</td>
+<td>个人驾照类别 （来源：主题 01–20 综合 · 报告期 2026-11）</td>
+</tr>
+<tr>
+<td>3</td>
+<td>怎么去（路径）</td>
+<td><strong>待定</strong></td>
+<td>路径链条清晰；落地 90 天清单已建；认定送出機関中国状态与落地细目待补</td>
+<td>C2</td>
+<td>认定送出機関中国状态；落地细目 （来源：主题 01–20 综合 · 报告期 2026-11）</td>
+</tr>
+<tr>
+<td>4</td>
+<td>去哪（定居地）</td>
+<td><strong>待定</strong></td>
+<td>7 维框架与候选地域就绪；个人定居地未记录</td>
+<td>C2</td>
+<td>个人定居地 （来源：主题 01–20 综合 · 报告期 2026-11）</td>
+</tr>
+<tr>
+<td>5</td>
+<td>最坏怎么办（退出）</td>
+<td><strong>待定</strong></td>
+<td>永住 / 归化 / 转职路径存在；16 / 17 / 20 已接入</td>
+<td>C2</td>
+<td>退出执行细目 （来源：主题 01–20 综合 · 报告期 2026-11）</td>
+</tr>
+</tbody>
+</table></details><div class="diff-block diff-mod"><span class="diff-badge">已更新 · 修改</span><table class="fixed">
+<thead>
+<tr>
+<th scope="col" style="width:16%">#</th>
+<th scope="col" style="width:16%">决策问题</th>
+<th scope="col" style="width:16%">结论</th>
+<th scope="col" style="width:16%">依据（摘要）</th>
+<th scope="col" style="width:16%">置信度</th>
+<th scope="col" style="width:20%">缺失</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>去不去（值不值）</td>
+<td><strong>待定</strong></td>
+<td>窗口已开（充足率 3.8%）、收入高于全产业均值；缺个人资金 / 时间窗，且「中国同岗到手」仅有行业年均工资口径</td>
+<td>C2</td>
+<td>个人参数；同岗到手口径 （来源：主题 01–20 综合 · 报告期 2026-11）</td>
+</tr>
+<tr>
+<td>2</td>
+<td>能不能去（门槛）</td>
+<td><strong>待定</strong></td>
+<td>四关明确（在留 / 考试 / 驾照 / 日语）；驾照转换成功率低、中国大陆无考点；个人驾照类别未记录</td>
+<td>C2</td>
+<td>个人驾照类别 （来源：主题 01–20 综合 · 报告期 2026-11）</td>
+</tr>
+<tr>
+<td>3</td>
+<td>怎么去（路径）</td>
+<td><strong>待定</strong></td>
+<td>路径链条清晰；落地 90 天清单已建；认定送出機関中国状态与落地细目待补</td>
+<td>C2</td>
+<td>认定送出機関中国状态；落地细目 （来源：主题 01–20 综合 · 报告期 2026-11）</td>
+</tr>
+<tr>
+<td>4</td>
+<td>去哪（定居地）</td>
+<td><strong>待定</strong></td>
+<td>7 维框架与候选地域就绪（13 期 2026-12 复核无变化）；个人定居地未记录</td>
+<td>C2</td>
+<td>个人定居地 （来源：主题 01–20 综合 · 报告期 2026-11 / 13 为 2026-12）</td>
+</tr>
+<tr>
+<td>5</td>
+<td>最坏怎么办（退出）</td>
+<td><strong>待定</strong></td>
+<td>永住 / 归化 / 转职路径存在；16 / 17 / 20 已接入</td>
+<td>C2</td>
+<td>退出执行细目 （来源：主题 01–20 综合 · 报告期 2026-11）</td>
+</tr>
+</tbody>
+</table></div><details class="diff-del-group"><summary>已更新 · 删除 1 处（点击展开）</summary><p><strong>总体判读</strong>（条件化，非 Go/No-Go）：当前处于「窗口已开、门槛明确、路径清晰」阶段，主要不确定性集中在<strong>驾照转换成功率</strong>、<strong>中介渠道可核验性</strong>与<strong>落地执行层</strong>。五问全部「待定」的根因不是事实缺失，而是<strong>个人参数（资金 / 家属 / 时间窗 / 驾照类别 / 定居地）尚未记录</strong>——事实面已由 01–20 基本覆盖，判定瓶颈在本人输入。 （来源：主题 01–20 综合 · 报告期 2026-11）</p></details><div class="diff-block diff-mod"><span class="diff-badge">已更新 · 修改</span><p><strong>总体判读</strong>（条件化，非 Go/No-Go）：当前处于「窗口已开、门槛明确、路径清晰」阶段，主要不确定性集中在<strong>驾照转换成功率</strong>、<strong>中介渠道可核验性</strong>与<strong>落地执行层</strong>。五问全部「待定」的根因不是事实缺失，而是<strong>个人参数（资金 / 家属 / 时间窗 / 驾照类别 / 定居地）尚未记录</strong>——事实面已由 01–20 基本覆盖，判定瓶颈在本人输入。本期为季度末复核，01–20 中仅 13 更新至 2026-12 期且为核验型轻运行，其余沿用 2026-11 期结论，未见推翻性证据。（来源：主题 01–20 综合 · 报告期 2026-11 / 13 为 2026-12）</p></div><p><strong>五问间关系</strong>：问题 1 决定「值不值得考虑」；问题 2 决定「有没有资格」；问题 3 决定「怎么落地」；问题 4 决定「在哪里生活」；问题 5 决定「最坏情况的兜底」。前五问任一为「否 / 不确定」时，决策应暂缓或做条件化安排。 （来源：本主题综合判定）</p><h3 id="0120">来源主题结论索引（01–20）</h3><details class="diff-del-group"><summary>已更新 · 删除 1 处（点击展开）</summary><table class="fixed">
+<thead>
+<tr>
+<th scope="col" style="width:33%">主题</th>
+<th scope="col" style="width:33%">本期关键结论</th>
+<th scope="col" style="width:34%">对应问题</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>来源：01-ssw-driver</td>
+<td>受入上限 22,100；在留 843 / 充足率 3.8%；求人倍率 2.56；月均工资 341,158 円；缺口 14%/34% 与 7%/25% 并列；L4 认证标准修订</td>
+<td>1 / 2 / 3</td>
+</tr>
+<tr>
+<td>来源：02-career-driver</td>
+<td>时间外上限月 45h；特定技能专门中介 / 登录支援机关为主渠道</td>
+<td>1 / 3</td>
+</tr>
+<tr>
+<td>来源：03-career-management</td>
+<td>管理岗过渡主线为内部升格；运行管理者试验 CBT・30 问・60% 已核实；资格 ≠ 岗位；48 个月计划</td>
+<td>5</td>
+</tr>
+<tr>
+<td>来源：04-industry-logistics</td>
+<td>「少数大手 + 海量零细」二元结构；自动化「干线先于末端、岗位重组」；宅配便高位小增；SPPI +4.6%</td>
+<td>1</td>
+</tr>
+<tr>
+<td>来源：05-industry-autonomous</td>
+<td>L4 制度化起步（10 カ所）；岗位时间表 Y1–5 正常积累期；中継输送催生新岗位；制度供给加速</td>
+<td>1</td>
+</tr>
+<tr>
+<td>来源：06-industry-technology</td>
+<td>IT 人才缺口中位 2030 年约 45 万；数字化岗位薪资带高；公司内转岗首选；日语门槛实务高于 JD</td>
+<td>5</td>
+</tr>
+<tr>
+<td>来源：07-economy-finance</td>
+<td>月均工资 341,158 円；最低賃金 1,177 円；汇率 4.1982 元；CPI 102.2；厚生年金个人 9.15%</td>
+<td>1 / 4 / 5</td>
+</tr>
+<tr>
+<td>来源：08-visa-immigration</td>
+<td>本分野不得 2 号；永住要件令和 8-10-01 改定；永住取消第 8 / 9 号；育成就労 2027-04-01、MOC 不含中国</td>
+<td>2 / 5</td>
+</tr>
+<tr>
+<td>来源：09-politics-law</td>
+<td>8 部法律栈；必熟 Top 5；维权五级阶梯与多语热线；在留取消 (1)–(10) 号；仮放免 / 监理措置</td>
+<td>3 / 5</td>
+</tr>
+<tr>
+<td>来源：10-education-qualification</td>
+<td>外免切替 2025-10 严格化；教习所费用；放送大学编入 40.6 万円修正；技人国两路线</td>
+<td>2</td>
+</tr>
+<tr>
+<td>来源：11-language-japanese</td>
+<td>中国大陆无 JFT-Basic 考点，主攻 JLPT N4（2027-07）；2026-12 JLPT 满员转 JFT-Basic；CEFR 参考表示</td>
+<td>2</td>
+</tr>
+<tr>
+<td>来源：12-culture-life</td>
+<td>健保 / 国保两轨道；自付 3 割；高额疗养费见直し；纸保险证退出；新生防災気象情報；UR 收入基准</td>
+<td>4</td>
+</tr>
+<tr>
+<td>来源：13-regional-info</td>
+<td>7 维评分框架；病床 879,728；日语指导 84,759 / 外国籍 73,313；候选地域速览；定居地待记录</td>
+<td>4</td>
+</tr>
+<tr>
+<td>来源：14-life-operations</td>
+<td>住居地届出 / 転入届 14 日；初期费用 4–7 个月；国保加征子ども・子育て支援金分；90 天清单</td>
+<td>3 / 4</td>
+</tr>
+<tr>
+<td>来源：15-health-wellbeing</td>
+<td>医保自付 3 割；高额疗养费 9.3 万示例；特定健診 40–74 岁；介護 40 岁以上；出産一时金 50 万円</td>
+<td>4 / 5</td>
+</tr>
+<tr>
+<td>来源：16-exit-transition-return</td>
+<td>退出・转型・回国三段框架；12+1 项 10 项已核验 / 3 项部分核验；永住取消口径更正</td>
+<td>5</td>
+</tr>
+<tr>
+<td>来源：17-migration-compliance</td>
+<td>六类骗术图谱；日本侧認定送出機関</td>
+<td>3</td>
+</tr>
+<tr>
+<td>来源：18-family-parenting</td>
+<td>1 号原则不可带家属；家族滞在证明清单；资格外活動 1 周 28 小时；出産一时金 50 万円</td>
+<td>3 / 4</td>
+</tr>
+<tr>
+<td>来源：19-safety-disaster</td>
+<td>信号矩阵绿灯 4 / 黄灯 2 / 灰灯 4；新生防災気象情報；防災庁发足；救急安心センター 42 地域</td>
+<td>4</td>
+</tr>
+</tbody>
+</table></details><div class="diff-block diff-mod"><span class="diff-badge">已更新 · 修改</span><table class="fixed">
+<thead>
+<tr>
+<th scope="col" style="width:33%">主题</th>
+<th scope="col" style="width:33%">本期关键结论</th>
+<th scope="col" style="width:34%">对应问题</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>来源：01-ssw-driver</td>
+<td>受入上限 22,100；在留 843 / 充足率 3.8%；求人倍率 2.56；月均工资 341,158 円；缺口 14%/34% 与 7%/25% 并列；L4 认证标准修订</td>
+<td>1 / 2 / 3</td>
+</tr>
+<tr>
+<td>来源：02-career-driver</td>
+<td>时间外上限月 45h；特定技能专门中介 / 登录支援机关为主渠道</td>
+<td>1 / 3</td>
+</tr>
+<tr>
+<td>来源：03-career-management</td>
+<td>管理岗过渡主线为内部升格；运行管理者试验 CBT・30 问・60% 已核实；资格 ≠ 岗位；48 个月计划</td>
+<td>5</td>
+</tr>
+<tr>
+<td>来源：04-industry-logistics</td>
+<td>「少数大手 + 海量零细」二元结构；自动化「干线先于末端、岗位重组」；宅配便高位小增；SPPI +4.6%</td>
+<td>1</td>
+</tr>
+<tr>
+<td>来源：05-industry-autonomous</td>
+<td>L4 制度化起步（10 カ所）；岗位时间表 Y1–5 正常积累期；中継输送催生新岗位；制度供给加速</td>
+<td>1</td>
+</tr>
+<tr>
+<td>来源：06-industry-technology</td>
+<td>IT 人才缺口中位 2030 年约 45 万；数字化岗位薪资带高；公司内转岗首选；日语门槛实务高于 JD</td>
+<td>5</td>
+</tr>
+<tr>
+<td>来源：07-economy-finance</td>
+<td>月均工资 341,158 円；最低賃金 1,177 円；汇率 4.1982 元；CPI 102.2；厚生年金个人 9.15%</td>
+<td>1 / 4 / 5</td>
+</tr>
+<tr>
+<td>来源：08-visa-immigration</td>
+<td>本分野不得 2 号；永住要件令和 8-10-01 改定；永住取消第 8 / 9 号；育成就労 2027-04-01、MOC 不含中国</td>
+<td>2 / 5</td>
+</tr>
+<tr>
+<td>来源：09-politics-law</td>
+<td>8 部法律栈；必熟 Top 5；维权五级阶梯与多语热线；在留取消 (1)–(10) 号；仮放免 / 监理措置</td>
+<td>3 / 5</td>
+</tr>
+<tr>
+<td>来源：10-education-qualification</td>
+<td>外免切替 2025-10 严格化；教习所费用；放送大学编入 40.6 万円修正；技人国两路线</td>
+<td>2</td>
+</tr>
+<tr>
+<td>来源：11-language-japanese</td>
+<td>中国大陆无 JFT-Basic 考点，主攻 JLPT N4（2027-07）；2026-12 JLPT 满员转 JFT-Basic；CEFR 参考表示</td>
+<td>2</td>
+</tr>
+<tr>
+<td>来源：12-culture-life</td>
+<td>健保 / 国保两轨道；自付 3 割；高额疗养费见直し；纸保险证退出；新生防災気象情報；UR 收入基准</td>
+<td>4</td>
+</tr>
+<tr>
+<td>来源：13-regional-info</td>
+<td>7 维评分框架；病床 879,728；日语指导 84,759 / 外国籍 73,313；候选地域速览；定居地待记录（2026-12 期：无新口径、活值无更新）</td>
+<td>4</td>
+</tr>
+<tr>
+<td>来源：14-life-operations</td>
+<td>住居地届出 / 転入届 14 日；初期费用 4–7 个月；国保加征子ども・子育て支援金分；90 天清单</td>
+<td>3 / 4</td>
+</tr>
+<tr>
+<td>来源：15-health-wellbeing</td>
+<td>医保自付 3 割；高额疗养费 9.3 万示例；特定健診 40–74 岁；介護 40 岁以上；出産一时金 50 万円</td>
+<td>4 / 5</td>
+</tr>
+<tr>
+<td>来源：16-exit-transition-return</td>
+<td>退出・转型・回国三段框架；12+1 项 10 项已核验 / 3 项部分核验；永住取消口径更正</td>
+<td>5</td>
+</tr>
+<tr>
+<td>来源：17-migration-compliance</td>
+<td>六类骗术图谱；日本侧認定送出機関</td>
+<td>3</td>
+</tr>
+<tr>
+<td>来源：18-family-parenting</td>
+<td>1 号原则不可带家属；家族滞在证明清单；资格外活動 1 周 28 小时；出産一时金 50 万円</td>
+<td>3 / 4</td>
+</tr>
+<tr>
+<td>来源：19-safety-disaster</td>
+<td>信号矩阵绿灯 4 / 黄灯 2 / 灰灯 4；新生防災気象情報；防災庁发足；救急安心センター 42 地域</td>
+<td>4</td>
+</tr>
+</tbody>
+</table></div><div class="diff-block diff-new"><span class="diff-badge">已更新 · 新增</span><p>报告期：除 13-regional-info 为 2026-12 期外，其余主题最新均为 2026-11 期；未更新主题沿用其最近值并注明（business-config 第一节 FRESHNESS_PRIORITY）。</p></div><h2 id="s2" class="sec">二、问题 1：去不去（值不值）</h2><h3 id="21">2.1 收入面</h3><li>运输业·邮政业月均现金给与总额 <strong>341,158 円</strong>（+4.9%，2026-09，2026-11-06 公布；全产业对照 311,409 円、+4.6%）（来源：主题 01 · 报告期 2026-11）。</li><li>全ト协 2025 年度版：男性大型司机月薪 <strong>39.5 万円</strong>（+4%）、全职务平均 <strong>35.98 万円</strong>（+5.3%）、含奖金 <strong>41.64 万円</strong>（+7.1%）（jta.or.jp 直读，A 级；原件待复核）（来源：主题 01 / 02 · 报告期 2026-11）。</li><li>求人抽样：东京圈 <strong>22–45 万円</strong> / 大阪圈 <strong>32–38 万円</strong> / 地方 <strong>25–49 万円</strong>（10 条样本中 9 条已官网回溯，聚合转载为主）（来源：主题 01 · 报告期 2026-11）。</li><li>口径警示：含赏与年收口径与官方月均现金给与 <strong>341,158 円</strong>（不含赏与）<strong>不可直接对比</strong>（来源：主题 02 · 报告期 2026-11）。</li><li>生活成本与物价：CPI <strong>102.2</strong>（2026 年 9 月分）；100 日元中间价 <strong>4.1982 元</strong>（[@FC-016]，2026-11-17）；厚生年金个人负担 <strong>9.15%</strong>（2026 年度）（来源：主题 07 · 报告期 2026-11）。</li><h3 id="22">2.2 缺口与窗口期</h3><li>有效求人倍率 <strong>2.56</strong>（2026-09，常用含パート；全产业 <strong>1.19</strong>）（来源：主题 01 · 报告期 2026-11）。</li><li>司机缺口（并列口径）：现状 <strong>14%</strong> / 2030 年 <strong>34%</strong>（政策包示意图）≠ 2030 年度平均约 <strong>7%</strong> / 最大约 <strong>25%</strong>（MLIT 再检证）；精确值 <strong>2025 年度不足 110,809 人 / 2030 年度不足 162,912 人</strong>（NX 总研试算）（来源：主题 01 / 04 · 报告期 2026-11）。</li><li>受入上限 <strong>22,100 人</strong>（2026-01-23 阁议，现行，至 2029-03 末）；在留 <strong>843 人</strong>、充足率 <strong>3.8%</strong>（2026-08 末）；1 号全体 438,128、2 号 23,348；2026-11-06 ISA 换版<strong>未换月</strong>（来源：主题 01 / 08 · 报告期 2026-11）。上限远未用满，但 <strong>2029-03 到期后的延续政策未定</strong>（来源：主题 08 · 报告期 2026-11）。</li><h3 id="23">2.3 行业可持续性</h3><li>运賃：日銀 SPPI「道路貨物輸送」<strong>+4.6%</strong>（2026-09 速報）；标准运賃 +8%；价格转嫁率 <strong>24.2% → 34.7%</strong>（2023-09 → 2025-09）（来源：主题 01 / 04 · 报告期 2026-11）。</li><li>倒産：TSR 2026-10 全国 <strong>934 件</strong>（-3.2%）、運輸業 <strong>38 件</strong>（+2.7%）、人手不足 <strong>50 件</strong>；TDB <strong>950 件</strong>、1–10 月 <strong>8,949 件</strong>、人手不足 <strong>56 件</strong>历史最多——「量减质紧」并存（来源：主题 01 / 04 · 报告期 2026-11）。</li><li>自动化：截至 2026-02 全国 <strong>10 カ所</strong>实现 L4 社会实装（原「12 件」已废止）；2026-11-03 国交省启动 <strong>L4／L5 无方向盘车辆统一认证标准修订</strong>（2026-12 生产车辆起适用）；岗位时间表判断为 <strong>Y1–5 正常积累期</strong>、Y5–10 干线 L4 逐步商用、Y10+ 最后一公里爬坡（推断）（来源：主题 01 / 05 · 报告期 2026-11）。</li><li>行业结构：物流业「少数大手 + 海量零细」二元结构（30 辆以下中小事業者占 85%）；改正物流効率化法 2027-04-01 起对荷主・物流事業者施行努力义务（来源：主题 04 · 报告期 2026-11）。</li><h3 id="24">2.4 判读</h3><p><strong>事实</strong>：窗口已开（充足率 3.8%、求人倍率 2.56）；受入上限以 <strong>22,100 人</strong>为准（2026-01-23 阁议，现行），24,500 为 ssw.go.jp 未同步旧值（来源：主题 01 / 08 · 报告期 2026-11）。收入高于全产业均值，但司机绝对收入仍偏低。</p><p><strong>推断</strong>：自动驾驶在 2027 年度前不构成实质就业威胁，Y1–5 为正常积累期；缺口修正节奏与 2029-03 上限续期决定窗口期长度。 （来源：主题 01 / 05 · 报告期 2026-11）</p><p><strong>⚠ 缺失</strong>：个人资金 / 时间窗未记录（PF-01 / PF-02 / PF-08）；「中国同岗到手」仅有行业年均工资口径（01 部分覆盖）。 （⚠ 缺口说明：个人参数未记录，属设计内缺失、非外部事实缺口；待个人档案 PF-01 / PF-02 / PF-08 填写后消解）</p><h2 id="s3" class="sec">三、问题 2：能不能去（门槛）</h2><h3 id="31">3.1 在留资格要件</h3><li>特定技能 1 号「自動車運送業」分野；受入上限 <strong>22,100</strong>（至 2029-03 末）；<strong>本分野不得 2 号</strong>（2 号仅 11 分野）（来源：主题 08 / 01 · 报告期 2026-11）。</li><li>卡车运転者区分 <strong>A2.2</strong> 不变；出租车 / 巴士区分 <strong>2027-04-01 起 COE 申请须 B1 相当以上</strong>（变更・更新适用时间仍在检讨，两种解读并列保留）（来源：主题 01 / 08 · 报告期 2026-11）。</li><li>本分野<strong>无健康检查义务</strong>、仅出租车 / 巴士新任研修内的「適性診断」（来源：主题 01 · 报告期 2026-11）。</li><li>育成就労 <strong>2027-04-01 施行</strong>；MOC 已签 <strong>8 国</strong>（含タイ、カンボジア等），<strong>均不含中国</strong>；自动车运送业运用要領<strong>未公布</strong>；2026-11-13 第 16 回有識者会議已审议改正案（議事要旨未掲載）（来源：主题 08 · 报告期 2026-11）。</li><li>支援体制要件改正 <strong>2027-04-01 施行</strong>：支援責任者・支援担当者须常勤选任、支援責任者受养成讲习、支援担当者数须超过「所属機関数 ÷10」与「1 号人数 ÷50」（来源：主题 08 / 01 · 报告期 2026-11）。</li><h3 id="32">3.2 考试与考场</h3><li>费用：ClassNK 技能試験 <strong>6,500 円</strong>、证明书 <strong>15,000 円</strong>（[@FC-009]）；JFT-Basic <strong>10,000 円</strong>（[@FC-008]）；JLPT N4 <strong>450 元</strong>（来源：主题 01 / 08 · 报告期 2026-11）。</li><li>实施国 18，<strong>中国大陆无考点</strong>；2026-12 JLPT N1–N5 <strong>全等级报名截止前满员</strong>，ISA 2026-10-05 专页建议改考 JFT-Basic（来源：主题 01 / 11 · 报告期 2026-11）。</li><li>日语路径：中国大陆无 JFT-Basic 考点，<strong>主攻 JLPT N4</strong>（目标 2027-07；每年 7 月 / 12 月两次；2027-07 报名窗口约 2027 年 3 月中下旬，推断）；N4 累计学习量 300–450h，分项底线为言语知识·读解 38/120、听解 19/60（来源：主题 11 · 报告期 2026-11）。</li><li>本期新增：JLPT 成绩自 2025-12 考试起附加 <strong>CEFR 参考表示</strong>（仅合格者；N3 综合 104 点以上、N2 综合 111 点以下合格对应 B1），为在留审查口径提供可读换算（来源：主题 11 · 报告期 2026-11）。</li><h3 id="33">3.3 驾照转换</h3><li>外免切替 <strong>2025-10 起大幅严格化</strong>：升级<strong>住址审核</strong>（原则要求住民票复印件），对持短期在留资格者影响大于考试本身（来源：主题 10 / 01 · 报告期 2026-11）。</li><li>制度背景：外免切替制度已因滥用与事故风险转向严格化（来源：主题 02 · 报告期 2026-11）。</li><li>教习所费用：普通教习全国官方均价（AT 限定）<strong>324,381 円</strong>（総務省 2026-09）；MT 通学 <strong>30–40 万円</strong>；大型 <strong>25–28 万円</strong>（来源：主题 10 / 01 · 报告期 2026-11）。</li><li>车种与驾照对应（2024 年新制度后）：普通（3.5t 未满）/ 準中型（3.5–7.5t）/ 中型（7.5–11t）/ 大型（11t 以上）/ 第二种（载客）；普通免许可直接换，准中 / 中型需另考（来源：主题 02 · 报告期 2026-11）。</li><h3 id="34">3.4 判读</h3><p><strong>事实</strong>：门槛明确，由「在留要件 + 考试 + 驾照 + 日语」四关构成；其中<strong>驾照转换成功率低</strong>与<strong>中国大陆无考点</strong>是两大瓶颈。 （来源：主题 01 / 08 / 10 / 11 · 报告期 2026-11）</p><p><strong>推断</strong>：若中国驾照无法顺利转换，需预留 30–40 万円教习所预算与 6–12 个月时间；考试需规划赴第三国或赴日受验行程。 （来源：主题 10 / 01 · 报告期 2026-11）</p><p><strong>⚠ 缺失</strong>：驾照转换的具体流程、书类、耗时细节（10 部分覆盖，待补专题）；<strong>个人驾照类别未记录</strong>（PF-13），无法判断外免切替对应关系。 （⚠ 缺口说明：① 流程细节属专题待补（10 部分覆盖）；② 个人驾照类别未记录（PF-13）属个人参数缺口、非外部事实）</p><h2 id="s4" class="sec">四、问题 3：怎么去（路径）</h2><h3 id="41">4.1 申请路径与时间线</h3><li>海外申请者先以「特定活动」（特定自动车运送业准备）入境（2025-02-17 起；卡车最长 <strong>6 个月</strong>）；未取得日本驾照则不能转入特定技能 1 号（来源：主题 01 · 报告期 2026-11）。</li><li>COE 手续费免费、标准审查 <strong>1–3 个月</strong>；在留許可手数料 <strong>2026-10-01 起改定</strong>（按在留期間区分；減額对象 变更 / 更新 1 万円、永住 2 万円）（来源：主题 01 / 08 · 报告期 2026-11）。</li><li>两条路径：A 海外直接申请（考试 + 雇佣契约 → 雇主受入计划书认定 → COE → 领馆签证 → 入境）；B 国内移行（持技能实习 / 育成就劳等资格者经在留资格变更）（来源：主题 08 · 报告期 2026-11）。</li><h3 id="42">4.2 中介与费用</h3><li><strong>日本侧</strong>：受入须有「1 号特定技能外国人支援計画」，送出機関须为对方国政府认定的「認定送出機関」；ISA 按国别公布名单（来源：主题 17 · 报告期 2026-11）。</li><li><strong>六类高频骗术</strong>（推断，基于官方警示归纳）：虚假招募、双重收费、保証金 / 保证金、签证挂靠、黑名单雇主、虚构受入计划书认定；识别要点为「要求先交大钱 + 承诺免考过关 + 拒绝书面化」（来源：主题 17 · 报告期 2026-11）。</li><li>签证费：円建约 <strong>15,000 円</strong>（单次）/ <strong>30,000 円</strong>（多次）；驻日领馆人民币口径 <strong>715 元</strong> / <strong>1,430 元</strong>（2026-07-01 起，上海 / 青岛 / 重庆三馆一致）（来源：主题 01 / 08 · 报告期 2026-11）。</li><li>登录支援机关：行情 <strong>2–4 万円/人·月</strong>；登录费 <strong>28,400 円</strong>；支援体制要件改正 <strong>2027-04-01 施行</strong>（推断：中小機関固定人力成本上升，行情存在上修压力，但无公开涨价证据）（来源：主题 01 · 报告期 2026-11）。</li><li>合同审查要点：日本《労働基準法》第 15 条工资等书面明示、第 16 条禁止预定違約金；口头承诺与通知书记载不一致时以书面为抗辩基准（来源：主题 17 / 09 · 报告期 2026-11）。</li><h3 id="43-90">4.3 落地 90 天执行清单（配套件）</h3><p>本节为 00 的<strong>执行层配套件</strong>，把「问题 3：怎么去」与「问题 4：去哪」收敛成可执行的时间线。事实源为 14-life-operations 2026-11 报告；⚠ 待补研究项表示该步骤现行值尚未系统覆盖。 （来源：主题 14-life-operations 2026-11 报告）</p><p><strong>时间线总览</strong></p><table class="fixed">
+<thead>
+<tr>
+<th scope="col" style="width:25%">阶段</th>
+<th scope="col" style="width:25%">窗口</th>
+<th scope="col" style="width:25%">核心目标</th>
+<th scope="col" style="width:25%">关键瓶颈</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>阶段 0 · 国内准备</td>
+<td>赴日前 6–12 个月</td>
+<td>日语 / 考试 / 驾照 / 中介</td>
+<td>考试考点、驾照转换 （来源：主题 14-life-operations 2026-11 报告，本主题执行框架）</td>
+</tr>
+<tr>
+<td>阶段 1 · 在留资格申请</td>
+<td>赴日前 3–6 个月</td>
+<td>COE 申请与审查</td>
+<td>中介资质、书类 （来源：主题 14-life-operations 2026-11 报告，本主题执行框架）</td>
+</tr>
+<tr>
+<td>阶段 2 · 赴日与落地</td>
+<td>抵达后 0–90 天</td>
+<td>住民登记 / 银行 / 手机 / 保险 / 驾照</td>
+<td>手续执行 （来源：主题 14-life-operations 2026-11 报告，本主题执行框架）</td>
+</tr>
+<tr>
+<td>阶段 3 · 上岗与稳定</td>
+<td>90 天后</td>
+<td>上岗 / 永住 / 家属</td>
+<td>职场适应 （来源：主题 14-life-operations 2026-11 报告，本主题执行框架）</td>
+</tr>
+</tbody>
+</table><p><strong>阶段 0 · 国内准备（赴日前 6–12 个月）</strong></p><table class="fixed">
+<thead>
+<tr>
+<th scope="col" style="width:20%">#</th>
+<th scope="col" style="width:20%">事项</th>
+<th scope="col" style="width:20%">关键事实</th>
+<th scope="col" style="width:20%">来源</th>
+<th scope="col" style="width:20%">状态</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0.1</td>
+<td>日语学习启动</td>
+<td>JLPT 每年 7 月 / 12 月两次；JFT-Basic 为 SSW 主考试；中国大陆无 JFT-Basic 考点</td>
+<td>来源：01 / 11</td>
+<td>已覆盖</td>
+</tr>
+<tr>
+<td>0.2</td>
+<td>日语考试报名</td>
+<td>JLPT N4 450 元；JFT-Basic 10,000 円；2026-12 JLPT 全等级满员</td>
+<td>来源：01 / 11</td>
+<td>已覆盖</td>
+</tr>
+<tr>
+<td>0.3</td>
+<td>技能試験报名</td>
+<td>ClassNK 技能試験 6,500 円、证明书 15,000 円</td>
+<td>来源：01</td>
+<td>已覆盖</td>
+</tr>
+<tr>
+<td>0.4</td>
+<td>驾照转换评估</td>
+<td>外免切替 2025-10 起严格化；需先确认中国驾照类别对应关系</td>
+<td>来源：10 / 01</td>
+<td>部分覆盖</td>
+</tr>
+<tr>
+<td>0.5</td>
+<td>教习所预算</td>
+<td>普通 AT 324,381 円；MT 通学 30–40 万円；大型 25–28 万円</td>
+<td>来源：10 / 01</td>
+<td>已覆盖</td>
+</tr>
+<tr>
+<td>0.6</td>
+<td>中介核验</td>
+<td>中国侧查商务部名单 + 国家移民管理局备案公示；日本侧查認定送出機関；只查一侧不足以排除风险</td>
+<td>来源：17</td>
+<td>部分覆盖</td>
+</tr>
+<tr>
+<td>0.7</td>
+<td>资金准备</td>
+<td>初期费用（签证 / 机票 / 押金礼金 / 生活费储备）需专项测算</td>
+<td>来源：00 / 14</td>
+<td>⚠ 待补研究</td>
+</tr>
+</tbody>
+</table><p><strong>阶段 1 · 在留资格申请（赴日前 3–6 个月）</strong></p><table class="fixed">
+<thead>
+<tr>
+<th scope="col" style="width:20%">#</th>
+<th scope="col" style="width:20%">事项</th>
+<th scope="col" style="width:20%">关键事实</th>
+<th scope="col" style="width:20%">来源</th>
+<th scope="col" style="width:20%">状态</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1.1</td>
+<td>COE 申请</td>
+<td>手续费免费、标准审查 1–3 个月</td>
+<td>来源：01 / 08</td>
+<td>已覆盖</td>
+</tr>
+<tr>
+<td>1.2</td>
+<td>特定活动入境</td>
+<td>2025-02-17 起可先以「特定活动」入境，卡车最长 6 个月</td>
+<td>来源：01</td>
+<td>已覆盖</td>
+</tr>
+<tr>
+<td>1.3</td>
+<td>签证费</td>
+<td>单次约 15,000 円 / 多次约 30,000 円；领馆人民币 715 元 / 1,430 元</td>
+<td>来源：01 / 08</td>
+<td>已覆盖</td>
+</tr>
+<tr>
+<td>1.4</td>
+<td>在留許可手数料</td>
+<td>2026-10-01 起改定（減額对象 变更 / 更新 1 万円、永住 2 万円）</td>
+<td>来源：08</td>
+<td>已覆盖</td>
+</tr>
+<tr>
+<td>1.5</td>
+<td>登录支援机关</td>
+<td>行情 2–4 万円/人·月；登录费 28,400 円；2027-04-01 要件改正</td>
+<td>来源：01 / 08</td>
+<td>已覆盖</td>
+</tr>
+<tr>
+<td>1.6</td>
+<td>在留资格变更</td>
+<td>未取得日本驾照则不能转入特定技能 1 号</td>
+<td>来源：01</td>
+<td>已覆盖</td>
+</tr>
+</tbody>
+</table><p><strong>阶段 2 · 赴日与落地（0–90 天）</strong></p><p>⚠ 本阶段为<strong>最大信息差区域</strong>：14 已建执行框架。 （来源：主题 14-life-operations 2026-11 报告）</p><table class="fixed">
+<thead>
+<tr>
+<th scope="col" style="width:20%">#</th>
+<th scope="col" style="width:20%">事项</th>
+<th scope="col" style="width:20%">关键事实</th>
+<th scope="col" style="width:20%">来源</th>
+<th scope="col" style="width:20%">状态</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2.1</td>
+<td>在留卡</td>
+<td>入国时交付；<strong>住居地を定めた日から 14 日以内</strong>办理「住居地の届出」</td>
+<td>来源：14 / 08</td>
+<td>已覆盖</td>
+</tr>
+<tr>
+<td>2.2</td>
+<td>住民登记（転入届）</td>
+<td><strong>住所を定めた日から 14 日以内</strong>申报；需护照 + 在留卡（或 COE）</td>
+<td>来源：14 / 08</td>
+<td>已覆盖</td>
+</tr>
+<tr>
+<td>2.3</td>
+<td>国民健康保険加入</td>
+<td>自付通常 3 割；2026 年度起加征「子ども・子育て支援金分」</td>
+<td>来源：14 / 15</td>
+<td>已覆盖</td>
+</tr>
+<tr>
+<td>2.4</td>
+<td>年金加入</td>
+<td>20 岁以上 60 岁以下住民须加入；国保与年金同窗口办理</td>
+<td>来源：14 / 07</td>
+<td>已覆盖</td>
+</tr>
+<tr>
+<td>2.5</td>
+<td>银行口座开设</td>
+<td>通常需在留卡 + 住民票 / 住所证明 + 印鉴；部分银行要求在留 6 个月以上</td>
+<td>来源：14</td>
+<td>部分覆盖</td>
+</tr>
+<tr>
+<td>2.6</td>
+<td>手机 / 网络契约</td>
+<td>格安 SIM 低于大手但回线 / 品质不同；光回线初装常有等待期</td>
+<td>来源：14</td>
+<td>—</td>
+</tr>
+<tr>
+<td>2.7</td>
+<td>水电燃气开通</td>
+<td>电力 2016 / 燃气 2017 全面自由化；开通需申请与使用开始</td>
+<td>来源：14</td>
+<td>已覆盖</td>
+</tr>
+<tr>
+<td>2.8</td>
+<td>住房签约</td>
+<td>初期费用含敷金 / 礼金 / 仲介手数料 / 保证会社 / 更新料，合计可达 4–7 个月房租</td>
+<td>来源：14 / 12</td>
+<td>已覆盖</td>
+</tr>
+<tr>
+<td>2.9</td>
+<td>垃圾与町内会</td>
+<td>ゴミ出し分类、町内会加入</td>
+<td>来源：12</td>
+<td>已覆盖</td>
+</tr>
+<tr>
+<td>2.10</td>
+<td>驾照转换 / 教习</td>
+<td>外免切替或合宿 / 通学；费用与耗时</td>
+<td>来源：10 / 01</td>
+<td>部分覆盖</td>
+</tr>
+<tr>
+<td>2.11</td>
+<td>特定技能 1 号变更</td>
+<td>取得驾照后申请在留资格变更</td>
+<td>来源：01 / 08</td>
+<td>已覆盖</td>
+</tr>
+<tr>
+<td>2.12</td>
+<td>紧急联络与防灾</td>
+<td>110 / 119 / 171 / #7119（42 地域）；自治体防灾邮件 / LINE 待登记</td>
+<td>来源：19 / 12 / 13</td>
+<td>部分覆盖</td>
+</tr>
+<tr>
+<td>2.13</td>
+<td>多语言窗口</td>
+<td>総務省多言語通訳コールセンター 050-1720-0849（令和 8-04-01〜令和 9-03-31、12 言語）</td>
+<td>来源：14</td>
+<td>已覆盖</td>
+</tr>
+</tbody>
+</table><p><strong>阶段 3 · 上岗与稳定（90 天后）</strong></p><table class="fixed">
+<thead>
+<tr>
+<th scope="col" style="width:20%">#</th>
+<th scope="col" style="width:20%">事项</th>
+<th scope="col" style="width:20%">关键事实</th>
+<th scope="col" style="width:20%">来源</th>
+<th scope="col" style="width:20%">状态</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>3.1</td>
+<td>上岗</td>
+<td>运行管理者 / 安全驾驶管理者等资格；运行管理者试验为 CBT・30 问・60% 基准</td>
+<td>来源：02 / 03</td>
+<td>已覆盖</td>
+</tr>
+<tr>
+<td>3.2</td>
+<td>税务申报</td>
+<td>確定申告 / 年末調整；住民税・社保滞纳与永住审查联动</td>
+<td>来源：07 / 09</td>
+<td>已覆盖</td>
+</tr>
+<tr>
+<td>3.3</td>
+<td>永住 / 归化评估</td>
+<td>本分野不得 2 号；永住须经其他在留资格转接；永住取消事由第 8 / 9 号</td>
+<td>来源：08 / 16</td>
+<td>部分覆盖</td>
+</tr>
+<tr>
+<td>3.4</td>
+<td>家属安排</td>
+<td>1 号原则不可带家属；2 号可带（须家族滞在）；家族滞在证明清单已核验</td>
+<td>来源：18 / 08</td>
+<td>部分覆盖</td>
+</tr>
+<tr>
+<td>3.5</td>
+<td>退出预案</td>
+<td>转职 / 永住 / 回国路径与年金衔接；16 / 20 已接入</td>
+<td>来源：16 / 08 / 20</td>
+<td>部分覆盖</td>
+</tr>
+</tbody>
+</table><p><strong>常见坑与答疑</strong></p><table class="fixed">
+<thead>
+<tr>
+<th scope="col" style="width:50%">常见问题</th>
+<th scope="col" style="width:50%">解答</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>刚抵达没有日本手机号，能办手续吗？</td>
+<td>住民登记、健康保険可凭在留卡与护照办理；手机契约通常需在留卡与银行账户</td>
+</tr>
+<tr>
+<td>没有在日保证人能租房吗？</td>
+<td>可通过保证会社；部分物件标注「保証人不要」；管理业者须有国家注册（200 户以上） （来源：主题 14 / 12 · 报告期 2026-11）</td>
+</tr>
+<tr>
+<td>银行开户被拒怎么办？</td>
+<td>改用邮局银行或外国人友好银行；先确认在留期限门槛</td>
+</tr>
+<tr>
+<td>水电燃气怎么开通？</td>
+<td>通过网络或电话申请，通常需 1–2 周；旧地址需办理解约 （来源：主题 14 / 12 · 报告期 2026-11）</td>
+</tr>
+<tr>
+<td>不会日语能看病吗？</td>
+<td>都市圈大型医院较多语言对应；地方需提前确认或带翻译；多语言窗口清单待补</td>
+</tr>
+<tr>
+<td>在留卡遗失怎么办？</td>
+<td>14 日内向入管局申请再交付；卡片有 IC 芯片可补办 （来源：主题 14 / 12 · 报告期 2026-11）</td>
+</tr>
+</tbody>
+</table><h3 id="44">4.4 判读</h3><p><strong>事实</strong>：路径链条为「中介 → 特定活动入境 → 考试 → 驾照 → 特定技能 1 号」，关键耗时在驾照与考试；中介资质在中国已明确为「许可 + 备案」双轨。 （来源：主题 01 / 08 / 17 · 报告期 2026-11）</p><p><strong>推断</strong>：中介是最大风险变量——无资质渠道属违法，且存在虚假招募与收费陷阱风险；建议只走商务部名单 + 备案公示可查的企业，并逐一核验日方受入机关。</p><p><strong>⚠ 缺失</strong>：日本侧認定送出機関的<strong>中国状态</strong>尚未确认；落地手续执行清单的通信 / 银行 / 自治体窗口现行值待补（14 基线已建，消费入口待登记册回写）。</p><h2 id="s5" class="sec">五、问题 4：去哪（定居地）</h2><h3 id="51">5.1 选择框架</h3><details class="diff-del-group"><summary>已更新 · 删除 1 处（点击展开）</summary><li>13 提供 <strong>7 维评分框架</strong>（岗位供给 ×3 / 薪资×成本 ×3 / 外国人支援 ×2 / 同胞密度 ×1 / 交通・归国便利 ×1 / 灾害风险 ×1 / 生活品质 ×1）与候选地域速览（来源：主题 13 · 报告期 2026-11）。</li></details><li class="diff-mod"><span class="diff-badge">已更新 · 修改</span>13 提供 <strong>7 维评分框架</strong>（岗位供给 ×3 / 薪资×成本 ×3 / 外国人支援 ×2 / 同胞密度 ×1 / 交通・归国便利 ×1 / 灾害风险 ×1 / 生活品质 ×1）与候选地域速览（来源：主题 13 · 报告期 2026-12，核验型轻运行）。</li><li>候选地域（定性，待实地补充）：埼玉（本庄 / 深谷 / 熊谷）、群马（太田 / 伊势崎）、爱知（名古屋周边）、静冈（富士 / 沼津）、福冈（北九州 / 福冈）、北海道 / 东北（来源：主题 13 · 报告期 2026-11）。</li><li>决策流程：Offer 阶段用 7 维框架打分（≥3.5 考虑）；入职前读该自治体「外国人生活ガイド」；落地 1 个月后实际体验 vs 预期复盘（来源：主题 13 · 报告期 2026-11）。</li><details class="diff-del-group"><summary>已更新 · 删除 1 处（点击展开）</summary><li>地域差证据：病院一般病床 <strong>879,728 床</strong>（厚生労働省 令和 6 年医療施設調査，2024-10-01）；日本語指導必要児童生徒 <strong>84,759 人</strong>、其中外国籍 <strong>73,313 人</strong>（令和 7 年度，+27.0%）；仍有 <strong>11.4%（9,699 人）未受任何形式指导</strong>（来源：主题 13 / 10 · 报告期 2026-11）。</li></details><li class="diff-mod"><span class="diff-badge">已更新 · 修改</span>地域差证据：病院一般病床 <strong>879,728 床</strong>（厚生労働省 令和 6 年医療施設調査，2024-10-01）；日本語指導必要児童生徒 <strong>84,759 人</strong>、其中外国籍 <strong>73,313 人</strong>（令和 7 年度，+27.0%）；仍有 <strong>11.4%（9,699 人）未受任何形式指导</strong>（来源：主题 13 · 报告期 2026-12；主题 10 · 报告期 2026-11）。</li><details class="diff-del-group"><summary>已更新 · 删除 1 处（点击展开）</summary><li>居住成本三口径并列：登记口径（令和 8 年都道府県地価調査，2026-09-15）≠ 成交口径（不動産情報ライブラリ 成約価格，令和 8 年 1–3 月分）≠ 挂牌口径（賃貸门户，预期指标）（来源：主题 13 · 报告期 2026-11）。</li></details><li class="diff-mod"><span class="diff-badge">已更新 · 修改</span>居住成本三口径并列：登记口径（令和 8 年都道府県地価調査，2026-09-15）≠ 成交口径（不動産情報ライブラリ 成約価格，令和 8 年 1–3 月分）≠ 挂牌口径（賃貸门户，预期指标）（来源：主题 13 · 报告期 2026-12，本期复核无变化）。</li><h3 id="52">5.2 生活成本与住房</h3><li>住房初期费用含敷金（0–2 个月）+ 礼金（0–2 个月）+ 仲介手数料（约 1 个月）+ 保证会社（首次约 0.5–1 个月）+ 更新料（约 1 个月 / 2 年），合计可达 <strong>4–7 个月</strong>房租（来源：主题 14 / 12 · 报告期 2026-11）。</li><li>UR 賃貸住宅收入基准（2026-11-12 核实）：家賃 62,500 円未満 → 基准月收 = 家賃 4 倍；62,500–200,000 円 → 25 万円；200,000 円以上 → 40 万円；存款基准 = 家賃 100 倍可替代收入基准（来源：主题 12 · 报告期 2026-11）。</li><li>生活成本与物价：100 日元中间价 4.1982 元；CPI 102.2（来源：主题 07 · 报告期 2026-11）。</li><details class="diff-del-group"><summary>已更新 · 删除 1 处（点击展开）</summary><li>多语言防灾情报：气象厅多语言版（含简体中文）、防灾厅避難情報ガイドライン（令和 8 年 3 月改定）、NHK WORLD-JAPAN 可访问；<strong>新生防災気象情報 2026-05-29 運用開始</strong>，警报名称直接标注警戒レベル数字；自治体防灾邮件 / LINE 待定居地确定后复核（来源：主题 12 / 13 / 19 · 报告期 2026-11）。</li></details><li class="diff-mod"><span class="diff-badge">已更新 · 修改</span>多语言防灾情报：气象厅多语言版（含简体中文）、防灾厅避難情報ガイドライン（令和 8 年 3 月改定）、NHK WORLD-JAPAN 可访问（13 于 2026-12-01 复核）；<strong>新生防災気象情報 2026-05-29 運用開始</strong>，警报名称直接标注警戒レベル数字；自治体防灾邮件 / LINE 待定居地确定后复核（来源：主题 12 / 13 / 19 · 报告期 2026-11 / 13 为 2026-12）。</li><li>应急电话：110 / 119 / 171 / #7119（<strong>19 报告现行口径 42 地域</strong>；12 报告曾载令和 6 年 11 月时点 36 地域——两时点并列）/ JNTO Visitor Hotline 050-3816-2787（来源：主题 19 / 12 · 报告期 2026-11）。</li><li>近期灾害：2026-07-28 熊本地震、2026-08 千叶豪雨、<strong>2026-11-08 静冈县西部地震（M5.7、最大震度 5 强、无海啸）</strong>——静冈候选地风险地图需复核（来源：主题 19 / 13 · 报告期 2026-11）。</li><h3 id="53">5.3 定居地档案（个人记录模板）</h3><p>本档案是 00 的<strong>个人记录件</strong>，承载「问题 4：去哪」的答案。与 13-regional-info 的定居地档案模板同源；<strong>个人记录与事实分离</strong>，事实项须可回溯。确定居住地后复制改名填写。 （来源：主题 13-regional-info 定居地档案模板）</p><p><strong>一、基本信息</strong></p><table class="fixed">
+<thead>
+<tr>
+<th scope="col" style="width:33%">字段</th>
+<th scope="col" style="width:33%">内容</th>
+<th scope="col" style="width:34%">备注</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>城市 / 区</td>
+<td></td>
+<td>例：群马县太田市</td>
+</tr>
+<tr>
+<td>入住时间</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>房租 / 通勤</td>
+<td>房租： 円 / 月；通勤： 分</td>
+<td></td>
+</tr>
+<tr>
+<td>住房形态</td>
+<td></td>
+<td>アパート / マンション / 寮 / 一戸建て</td>
+</tr>
+<tr>
+<td>保证人 / 保证会社</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table><p><strong>二、行政与公共服务</strong></p><table class="fixed">
+<thead>
+<tr>
+<th scope="col" style="width:33%">字段</th>
+<th scope="col" style="width:33%">内容</th>
+<th scope="col" style="width:34%">备注</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>自治体外籍支援窗口</td>
+<td></td>
+<td>多语言窗口地址 / 电话 / 营业时间</td>
+</tr>
+<tr>
+<td>住民票 / 在留卡地址</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>免费 / 低额日语教室</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>自治体防灾邮件 / LINE</td>
+<td></td>
+<td>登录日期 / 渠道</td>
+</tr>
+<tr>
+<td>避難所</td>
+<td></td>
+<td>最近避難所名称 / 距离</td>
+</tr>
+</tbody>
+</table><p><strong>三、医疗</strong></p><table class="fixed">
+<thead>
+<tr>
+<th scope="col" style="width:33%">字段</th>
+<th scope="col" style="width:33%">内容</th>
+<th scope="col" style="width:34%">备注</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>かかりつけ病院</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>主要医院 / 夜间救急</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>歯科</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>精神科 / 心理支援</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table><p><strong>四、生活</strong></p><table class="fixed">
+<thead>
+<tr>
+<th scope="col" style="width:33%">字段</th>
+<th scope="col" style="width:33%">内容</th>
+<th scope="col" style="width:34%">备注</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>常用店（超市 / 药局 / 便利店）</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>公共交通（最近駅 / 路線 / IC卡）</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>银行 / 邮局</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>手机 / 网络</td>
+<td></td>
+<td>运营商 / 回路</td>
+</tr>
+<tr>
+<td>町内会 / 自治会</td>
+<td></td>
+<td>加入状态</td>
+</tr>
+</tbody>
+</table><p><strong>五、防灾与安全</strong></p><table class="fixed">
+<thead>
+<tr>
+<th scope="col" style="width:33%">字段</th>
+<th scope="col" style="width:33%">内容</th>
+<th scope="col" style="width:34%">备注</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>灾害风险（地震 / 水害 / 土砂）</td>
+<td></td>
+<td>见 13 / 19 登记册「災害リスク」</td>
+</tr>
+<tr>
+<td>避難所 / 避難経路</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>防災セット / 備蓄</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>紧急联络方式</td>
+<td></td>
+<td>110 / 119 / 家属 / 公司 （来源：本主题个人记录模板）</td>
+</tr>
+</tbody>
+</table><h3 id="54">5.4 判读</h3><details class="diff-del-group"><summary>已更新 · 删除 1 处（点击展开）</summary><p><strong>事实</strong>：框架与候选地域数据就绪，可作为选择依据；13 登记册 #1–#4 活值仍待基线确立。</p></details><div class="diff-block diff-mod"><span class="diff-badge">已更新 · 修改</span><p><strong>事实</strong>：框架与候选地域数据就绪，可作为选择依据；13 登记册 #1–#4 活值仍待基线确立（2026-12 期核验无更新）。</p></div><p><strong>⚠ 缺失</strong>：<strong>个人定居地选择未记录</strong>——13 的定居地档案为空白模板，需在确定居住地后填写（含城市 / 区、入住时间、房租 / 通勤、自治体外籍支援窗口、免费日语教室、主要医院 / 夜间救急、常用店等字段）。 （⚠ 缺口说明：个人记录未填写，属设计内缺失、非外部事实缺口；待定居地确定后填写）</p><h2 id="s6" class="sec">六、问题 5：最坏怎么办（退出）</h2><h3 id="61">6.1 长期路径</h3><li>本分野<strong>不得 2 号</strong>；「1 号 → 2 号」路径不存在；长期主线为 <strong>1 号 → 技人国 / 高度专门职 → 永住（约 10 年）</strong>（来源：主题 08 · 报告期 2026-11）。</li><li>永住要件：永住許可ガイドライン于 <strong>令和 8-10-01 改定</strong>（<strong>令和 9-04-01 起申请适用</strong>），新增 / 明确 <strong>世帯年収、年金受給見込、日本語能力（B1 相当以上）、制度理解、学齢期子の就学</strong>等要素；同批 <strong>永住者取消ガイドライン</strong> 于令和 9-04-01 起运用，取消事由为 <strong>第 8 号 / 第 9 号</strong>（<strong>无「3 年」门槛</strong>），并设 <strong>職権変更（原则「定住者」）</strong> 与 <strong>通報</strong>（入管法第 62 条の 2）（来源：主题 08 / 16 · 报告期 2026-11）。</li><li>转职路径：司机 → 运行管理者 / 物流管理岗；管理岗过渡主线为<strong>内部升格</strong>；资格 ≠ 岗位（来源：主题 02 / 03 · 报告期 2026-11）。</li><li>数字化转型：公司内 DX / 系统担当 ＞ 3PL 大手系统岗 ＞ 物流 SaaS 实施顾问（推断）；IT 人才缺口中位 2030 年约 <strong>45 万</strong>；外国人 IT 就业约 204 万人（来源：主题 06 · 报告期 2026-11）。</li><li>在留风险与救济：在留資格取消事由现行列为 <strong>(1)–(10) 号</strong>；退去强制后再入境限制 <strong>5 年（事情により 10 年）</strong>、出国命令 <strong>1 年（短期滞在入国场合 5 年）</strong>；仮放免以<strong>身元保証人</strong>为核心、无保証金；监理措置可附 <strong>300 万円を超えない範囲</strong>的保証金（来源：主题 09 · 报告期 2026-11）。</li><h3 id="62-16">6.2 退出执行层（16 接入）</h3><li>16-exit-transition-return 已接入（登记册 v1.1）：退出・转型・回国三段框架（退出：退職 / 雇用保険 / 健康保険任意継続 / 被用者保険退出 / 在留资格状态；转型：在留資格変更 / 特定活動 / 転職边界 / 2 号限制；回国：年金脱退执行 / 帰国前確定申告 / 在留卡 / 再入国 / 退室 / 通信・银行・车辆）。（来源：主题 16 · 报告期 2026-11）</li><li>核验状态：12+1 项中 <strong>10 项已核验 / 3 项部分核验</strong>；本版新增永住取消事由口径更正、永住許可ガイドライン适用时点明确为令和 9-04-01（来源：主题 16 · 报告期 2026-11）。</li><li>关键执行值：在留卡返納 14 日以内、再入国最長 5 年、みなし再入国 1 年以内；帰国前確定申告 2/16–3/15（来源：主题 16 · 报告期 2026-11）。</li><h3 id="63">6.3 年金 / 保险衔接</h3><li>健康保険任意継続（被用者保险退职后继续）≠ 国民健康保険加入；厚生年金脱退一时金只研究申请执行，金额计算口径归 07（来源：主题 16 / 07 · 报告期 2026-11）。</li><li>脱退后仍可能有住民税・年金后续纳付义务；对永住 / 归化的影响须结合 08 最新口径（第 8 号为「入管法上の義務不遵守・故意に公租公課不払」）（来源：主题 16 / 08 · 报告期 2026-11）。</li><h3 id="64">6.4 判读</h3><p><strong>事实</strong>：长期路径（永住 / 归化 / 转职 / 数字化）存在，但本分野不能直接升 2 号；退出执行层已由 16 接入，中国侧衔接由 20 接入。 （来源：主题 08 / 16 / 20 · 报告期 2026-11）</p><h2 id="s7" class="sec">七、暴露的缺失清单</h2><p>按「决策价值 × 缺口完整度」排序。<strong>核心清单与 <code>data/decision_hub_registry.md</code> 第二节 v1.4 同步</strong>；另列「衍生缺口」承载个人参数与登记册活值。</p><h3 id="71">7.1 核心缺失清单（补缺触发器）</h3><details class="diff-del-group"><summary>已更新 · 删除 1 处（点击展开）</summary><table class="fixed">
+<thead>
+<tr>
+<th scope="col" style="width:20%">优先级</th>
+<th scope="col" style="width:20%">缺失</th>
+<th scope="col" style="width:20%">覆盖问题</th>
+<th scope="col" style="width:20%">缺口证据</th>
+<th scope="col" style="width:20%">期限</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>已接入</td>
+<td>在日生活实务与行政手续（14）</td>
+<td>怎么去 / 去哪</td>
+<td>已建基线与报告；词库实体 25 条</td>
+<td>已完成（2026-11-14） （来源：本主题登记册与词库）</td>
+</tr>
+<tr>
+<td>已接入</td>
+<td>医疗 · 健康 · 心理（15）</td>
+<td>去哪 / 最坏怎么办</td>
+<td>已建基线与报告；词库实体 19 条</td>
+<td>已完成（2026-11-14） （来源：本主题登记册与词库）</td>
+</tr>
+<tr>
+<td>已接入</td>
+<td>退出 · 转型 · 回国（16）</td>
+<td>最坏怎么办</td>
+<td>已建基线；12+1 项 10 项已核验 / 3 项部分核验</td>
+<td>已完成（2026-11-14） （来源：本主题登记册与词库）</td>
+</tr>
+<tr>
+<td>已接入</td>
+<td>家族 · 育儿（18）</td>
+<td>怎么去 / 去哪</td>
+<td>已建基线；词库实体 35 条</td>
+<td>已完成（2026-11-14） （来源：本主题登记册与词库）</td>
+</tr>
+<tr>
+<td>已接入</td>
+<td>防灾 · 安全 · 治安（19）</td>
+<td>去哪</td>
+<td>已建基线；词库实体 27 条</td>
+<td>已完成（2026-11-14） （来源：本主题登记册与词库）</td>
+</tr>
+<tr>
+<td>已接入</td>
+<td>劳务输出与中介合规（17）</td>
+<td>怎么去</td>
+<td>已建基线；词库实体 28 条</td>
+<td>已完成（2026-11-14） （来源：本主题登记册与词库）</td>
+</tr>
+<tr>
+<td>已接入</td>
+<td>中国侧行前与回国（20）</td>
+<td>怎么去 / 最坏怎么办</td>
+<td>已建基线；词库实体 34 条</td>
+<td>已完成（2026-11-14） （来源：本主题登记册与词库）</td>
+</tr>
+<tr>
+<td><strong>P1</strong></td>
+<td>不许可 / 拒签救济</td>
+<td>能不能去</td>
+<td>08 已交付审查与救济章；<strong>再申请 / 补正时限无官方统一基准</strong></td>
+<td>2026-12-31（最近季度复核） （来源：本主题登记册与词库）</td>
+</tr>
+<tr>
+<td><strong>P1</strong></td>
+<td>取消・退去・収容・仮放免救济</td>
+<td>最坏怎么办</td>
+<td>09 已交付在留风险与救济章</td>
+<td>2026-12-31（最近季度复核） （来源：本主题登记册与词库）</td>
+</tr>
+<tr>
+<td>已完成</td>
+<td>关键词体系与搜索层</td>
+<td>全部</td>
+<td>关键词表 / 问题索引 / 五问视图 / <code>search-index.json</code> 已实现，纳入 <code>build_hub --check</code> 检索层校验；SEO 元数据已写入 <code>index.html</code></td>
+<td>已完成（2026-11-19） （来源：本主题登记册与词库）</td>
+</tr>
+<tr>
+<td>P2</td>
+<td>类别级补漏</td>
+<td>全部</td>
+<td>核心制度 / 家庭事件 / 中国侧词表待补录</td>
+<td>2026-12-01（月度维护窗口） （来源：本主题登记册与词库）</td>
+</tr>
+</tbody>
+</table></details><div class="diff-block diff-mod"><span class="diff-badge">已更新 · 修改</span><table class="fixed">
+<thead>
+<tr>
+<th scope="col" style="width:20%">优先级</th>
+<th scope="col" style="width:20%">缺失</th>
+<th scope="col" style="width:20%">覆盖问题</th>
+<th scope="col" style="width:20%">缺口证据</th>
+<th scope="col" style="width:20%">期限</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>已接入</td>
+<td>在日生活实务与行政手续（14）</td>
+<td>怎么去 / 去哪</td>
+<td>已建基线与报告；词库实体 25 条</td>
+<td>已完成（2026-11-14） （来源：本主题登记册与词库）</td>
+</tr>
+<tr>
+<td>已接入</td>
+<td>医疗 · 健康 · 心理（15）</td>
+<td>去哪 / 最坏怎么办</td>
+<td>已建基线与报告；词库实体 19 条</td>
+<td>已完成（2026-11-14） （来源：本主题登记册与词库）</td>
+</tr>
+<tr>
+<td>已接入</td>
+<td>退出 · 转型 · 回国（16）</td>
+<td>最坏怎么办</td>
+<td>已建基线；12+1 项 10 项已核验 / 3 项部分核验</td>
+<td>已完成（2026-11-14） （来源：本主题登记册与词库）</td>
+</tr>
+<tr>
+<td>已接入</td>
+<td>家族 · 育儿（18）</td>
+<td>怎么去 / 去哪</td>
+<td>已建基线；词库实体 35 条</td>
+<td>已完成（2026-11-14） （来源：本主题登记册与词库）</td>
+</tr>
+<tr>
+<td>已接入</td>
+<td>防灾 · 安全 · 治安（19）</td>
+<td>去哪</td>
+<td>已建基线；词库实体 27 条</td>
+<td>已完成（2026-11-14） （来源：本主题登记册与词库）</td>
+</tr>
+<tr>
+<td>已接入</td>
+<td>劳务输出与中介合规（17）</td>
+<td>怎么去</td>
+<td>已建基线；词库实体 28 条</td>
+<td>已完成（2026-11-14） （来源：本主题登记册与词库）</td>
+</tr>
+<tr>
+<td>已接入</td>
+<td>中国侧行前与回国（20）</td>
+<td>怎么去 / 最坏怎么办</td>
+<td>已建基线；词库实体 34 条</td>
+<td>已完成（2026-11-14） （来源：本主题登记册与词库）</td>
+</tr>
+<tr>
+<td><strong>P1</strong></td>
+<td>不许可 / 拒签救济</td>
+<td>能不能去</td>
+<td>08 已交付审查与救济章；<strong>再申请 / 补正时限无官方统一基准</strong></td>
+<td>2026-12-31（最近季度复核；本期复核未闭环，官方深链未取得） （来源：本主题登记册与词库）</td>
+</tr>
+<tr>
+<td><strong>P1</strong></td>
+<td>取消・退去・収容・仮放免救济</td>
+<td>最坏怎么办</td>
+<td>09 已交付在留风险与救济章</td>
+<td>2026-12-31（最近季度复核；本期复核未闭环） （来源：本主题登记册与词库）</td>
+</tr>
+<tr>
+<td>已完成</td>
+<td>关键词体系与搜索层</td>
+<td>全部</td>
+<td>关键词表 / 问题索引 / 五问视图 / <code>search-index.json</code> 已实现，纳入 <code>build_hub --check</code> 检索层校验；SEO 元数据已写入 <code>index.html</code></td>
+<td>已完成（2026-11-19） （来源：本主题登记册与词库）</td>
+</tr>
+<tr>
+<td>P2</td>
+<td>类别级补漏</td>
+<td>全部</td>
+<td>核心制度 / 家庭事件 / 中国侧词表待补录</td>
+<td>2026-12-01 窗口到期；系统未闭条目 0（pending-p2.json，2026-11-22） （来源：本主题登记册与词库 / pending-p2）</td>
+</tr>
+</tbody>
+</table></div><h3 id="72">7.2 衍生缺口（个人参数 · 登记册活值）</h3><table class="fixed">
+<thead>
+<tr>
+<th scope="col" style="width:20%">#</th>
+<th scope="col" style="width:20%">缺口</th>
+<th scope="col" style="width:20%">覆盖问题</th>
+<th scope="col" style="width:20%">现状</th>
+<th scope="col" style="width:20%">触发条件</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>D-01</td>
+<td>个人参数六维度（资金 / 家属 / 时间窗 / 日语 / 驾照 / 定居地）</td>
+<td>全部</td>
+<td>17 项中 11 项「待定」（含待记录 7 项）</td>
+<td>个人输入后即启动 （来源：本主题登记册 / 个人参数）</td>
+</tr>
+<tr>
+<td>D-02</td>
+<td>「中国同岗到手」对比</td>
+<td>去不去</td>
+<td>仅有行业年均工资口径（133,981 元 / 2025）</td>
+<td>个人同岗数据采集 （来源：本主题登记册 / 个人参数）</td>
+</tr>
+<tr>
+<td>D-03</td>
+<td>13 登记册 #1–#4 活值 + 个人定居地档案</td>
+<td>去哪</td>
+<td>均待基线确立 / 待记录（目标地域未定、档案空白）</td>
+<td>个人选定目标地域 / 确定居住地后</td>
+</tr>
+<tr>
+<td>D-04</td>
+<td>14 银行 / 保证会社门槛；19 自治体防灾渠道 / 治安数值</td>
+<td>怎么去 / 去哪</td>
+<td>部分覆盖</td>
+<td>个人定居地确定后 / 官方统计发布 （来源：本主题登记册 / 个人参数）</td>
+</tr>
+<tr>
+<td>D-05</td>
+<td>16 剩余 3 项部分核验（健康保険任意継続 / 脱退一时金 / 退室解約）；17 认定送出機関中国状态</td>
+<td>怎么去 / 最坏怎么办</td>
+<td>—（官方深链 / ISA 中国页原文未取得）</td>
+<td>官方发布 / ISA 名单更新时 （来源：本主题登记册 / 个人参数）</td>
+</tr>
+<tr>
+<td>D-06</td>
+<td>07 健康保険个人负担率 · 个人收支结算；03 / 04 / 10 登记册活值</td>
+<td>1 / 2 / 5</td>
+<td>待基线 / 待记录 / 多项待基线确立</td>
+<td>个人收支记录建立后 / 官方发布</td>
+</tr>
+</tbody>
+</table><h2 id="s8" class="sec">八、数据可靠性与局限说明</h2><h3 id="81">8.1 核验程度分级</h3><li><strong>S 级（官方一手，直读原文）</strong>：01 / 04 / 07 / 08 / 09 / 10 / 13 / 14 / 15 / 17 / 18 / 19 / 20 引用的 ISA、厚労省、国交省、警察庁、e-Gov、文科省、総務省、商务部、国家移民管理局等官方页；全ト协工资调查（jta.or.jp 直读）。</li><li><strong>A 级（官方一手经转引 / 权威行业机构）</strong>：SGHD 決算短信、运行管理者試験中心。</li><li><strong>B 级（企业 / 机构官网）</strong>：教习所费用行情（TRUCK-BANK / くらシム）、各银行 / 运营商官网。</li><li><strong>C 级（平台抽样 / 手册估算）</strong>：求人样本（9 / 10 条已回溯）、生活成本模型（手册估算）。</li><h3 id="82">8.2 已知口径冲突（并列呈现，不合并、不取均值）</h3><table class="fixed">
+<thead>
+<tr>
+<th scope="col" style="width:50%">指标</th>
+<th scope="col" style="width:50%">并列口径</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>受入上限</td>
+<td><strong>22,100</strong>（现行，moj.go.jp）≠ 24,500（ssw.go.jp 未同步旧值） （来源：本报告各节口径并列）</td>
+</tr>
+<tr>
+<td>司机缺口</td>
+<td>政策包 14% / 34% ≠ MLIT 再检证 7% / 25% ≠ NX 总研试算 110,809 / 162,912 人 （来源：本报告各节口径并列）</td>
+</tr>
+<tr>
+<td>工资</td>
+<td>厚労省现金给与 341,158 円 ≠ 全ト协含赏与 41.64 万 （来源：本报告各节口径并列）</td>
+</tr>
+<tr>
+<td>最低賃金</td>
+<td>2025 年度官方 1,121 円 ≠ 目安值 1,118 円 ≠ 2026 年度 1,177 円 （来源：本报告各节口径并列）</td>
+</tr>
+<tr>
+<td>运賃</td>
+<td>日銀 SPPI 道路貨物 +4.6% ≠ WebKit 運賃指数 ≠ 大分類「運輸・郵便」+8.4% （来源：本报告各节口径并列）</td>
+</tr>
+<tr>
+<td>倒産</td>
+<td>帝国データバンク ≠ 東京商工リサーチ（不可相加）</td>
+</tr>
+<tr>
+<td>签证费</td>
+<td>円建约 15,000 円 ≠ 领馆人民币 715 元 / 1,430 元 （来源：本报告各节口径并列）</td>
+</tr>
+<tr>
+<td>救急安心センター / 永住取消事由 / L4 进展</td>
+<td>#7119 覆盖 42 地域（19 现行）≠ 36 地域（12 令和 6 年 11 月时点）；永住取消第 8 / 9 号（08 / 16 更正）≠ 「连续 3 年未纳税」旧表述（07 手册仍载）；L4 实装 10 カ所（2026-02）≠ 实证项目数 ≠ 路线图目标（2030 年 1 万台）</td>
+</tr>
+</tbody>
+</table><h3 id="83">8.3 主要局限</h3><details class="diff-del-group"><summary>已更新 · 删除 1 处（点击展开）</summary><li>本主题不新增一手来源，结论完全依赖 01–20 的更新节奏；来源主题报告期以 2026-11 期为主。</li></details><li class="diff-mod"><span class="diff-badge">已更新 · 修改</span>本主题不新增一手来源，结论完全依赖 01–20 的更新节奏；本期仅 13-regional-info 更新至 2026-12 期，其余主题仍以 2026-11 期为最近值（business-config 第一节 FRESHNESS_PRIORITY）。</li><li>五问判定的瓶颈已从「事实缺失」转向「个人参数缺失」——17 项个人参数中 11 项待定，导致五问无法由「待定」转为「是 / 否」。</li><li>落地执行层（14）、医疗（15）、退出（16）、中介（17）、家族（18）、防灾（19）、中国侧（20）已接入，但各自登记册仍有待基线确立项。</li><li>部分数值为手册估算或媒体转引（生活成本、含赏与年收、外免切替人数、健康保険任意継続等），已逐条标注核验状态。</li><h3 id="84">8.4 时间基准</h3><details class="diff-del-group"><summary>已更新 · 删除 1 处（点击展开）</summary><li>数据基准日：<strong>2026-11-17</strong>；引用来源主题的报告期以 2026-11 期为主，活值基准版本以各主题登记册为准。</li></details><li class="diff-mod"><span class="diff-badge">已更新 · 修改</span>数据基准日：<strong>2026-12-01</strong>；引用来源主题的报告期以 2026-11 期为主、13-regional-info 为 2026-12 期，活值基准版本以各主题登记册为准。</li><li>高优先监测对象：01 / 07 / 08 / 09 / 10 / 13 / 14 / 15 / 16 / 17 / 18 / 19 / 20。</li><h2 id="s9" class="sec">置信度标注</h2><table class="fixed">
+<thead>
+<tr>
+<th scope="col" style="width:20%">关键结论/数字</th>
+<th scope="col" style="width:20%">来源</th>
+<th scope="col" style="width:20%">时效</th>
+<th scope="col" style="width:20%">核验状态</th>
+<th scope="col" style="width:20%">分级码</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>受入上限 22,100 人（2026-01-23 阁议，现行）</td>
+<td>来源：主题 01 / 08 报告（官方一手转引）</td>
+<td>新</td>
+<td>已核验</td>
+<td>A1</td>
+</tr>
+<tr>
+<td>自動車運送業 1 号在留 843 人、充足率 3.8%（2026-08 末）</td>
+<td>来源：主题 01 / 08 报告（官方一手转引）</td>
+<td>新</td>
+<td>已核验</td>
+<td>A1</td>
+</tr>
+<tr>
+<td>有效求人倍率 2.56（2026-09，常用含パート）</td>
+<td>来源：主题 01 报告（厚労省转引）</td>
+<td>新</td>
+<td>已核验</td>
+<td>A1</td>
+</tr>
+<tr>
+<td>运输业·邮政业月均现金给与 341,158 円（2026-09）</td>
+<td>来源：主题 01 / 07 报告（厚労省转引）</td>
+<td>新</td>
+<td>已核验</td>
+<td>A1</td>
+</tr>
+<tr>
+<td>100 日元中间价 4.1982 元（2026-11-17）</td>
+<td>来源：主题 07 报告（外汇交易中心转引）</td>
+<td>新</td>
+<td>已核验</td>
+<td>A1</td>
+</tr>
+<tr>
+<td>CPI 综合指数 102.2（2026 年 9 月分，+2.1%）</td>
+<td>来源：主题 07 报告（官方统计转引）</td>
+<td>新</td>
+<td>已核验</td>
+<td>A1</td>
+</tr>
+<tr>
+<td>司机缺口 2025 年度 110,809 人 / 2030 年度 162,912 人（NX 总研试算）</td>
+<td>来源：主题 01 / 04 报告（国交省检讨会中间总结转引）</td>
+<td>旧（2022 年推计）</td>
+<td>已核验（推算值）</td>
+<td>A3</td>
+</tr>
+<tr>
+<td>永住取消事由第 8 号 / 第 9 号（无「3 年」门槛）</td>
+<td>来源：主题 08 / 16 报告（入管法口径转引）</td>
+<td>新</td>
+<td>已核验</td>
+<td>A1</td>
+</tr>
+<tr>
+<td>含赏与年收约 430 万円</td>
+<td>来源：主题 02 报告（行业报告口径）</td>
+<td>中</td>
+<td>—</td>
+<td>C3</td>
+</tr>
+<tr>
+<td>生活成本 10.5–17.0 万円/月</td>
+<td>主题 07 报告（手册估算）</td>
+<td>中</td>
+<td>—</td>
+<td>C3</td>
+</tr>
+<tr>
+<td>中国侧对照：交通运输、仓储和邮政业年均工资 133,981 元</td>
+<td>来源：主题 01 报告（国家统计局转引，行业年均工资口径）</td>
+<td>新</td>
+<td>部分核验（非「同岗到手」口径）</td>
+<td>A2</td>
+</tr>
+<tr>
+<td>五问判定「是 0 / 否 0 / 待定 5」</td>
+<td>来源：本主题综合判定（分析）</td>
+<td>新</td>
+<td>—</td>
+<td>C3</td>
+</tr>
+</tbody>
+</table><p>注：本期未逐条取得官方原文的条目按 C3 处理。</p><h2 id="s10" class="sec">九、参考来源清单</h2><h3 id="0120_1">来源主题报告（01–20，只读引用）</h3><li><a href="../../01-ssw-driver/reports/2026-11-ssw-driver.md">01-ssw-driver · 2026-11 月度报告</a> — 受入上限 / 在留者数 / 缺口 / 收入 / 考试 / 驾照 / 中介</li><li><a href="../../02-career-driver/reports/2026-11-career-driver.md">02-career-driver · 2026-11 月度报告</a> — 薪资结构 / 工时合规 / 求职渠道</li><li><a href="../../03-career-management/reports/2026-11-career-management.md">03-career-management · 2026-11 月度报告</a> — 管理岗路径 / 运行管理者试验 / 晋升档案</li><li><a href="../../04-industry-logistics/reports/2026-11-industry-logistics.md">04-industry-logistics · 2026-11 月度报告</a> — 行业结构 / 运賃 / 倒産 / 2024 年問題</li><li><a href="../../05-industry-autonomous/reports/2026-11-industry-autonomous.md">05-industry-autonomous · 2026-11 月度报告</a> — L4 进展与岗位影响</li><li><a href="../../06-industry-technology/reports/2026-11-industry-technology.md">06-industry-technology · 2026-11 月度报告</a> — 数字化技能 / IT 人才缺口 / 薪资带</li><li><a href="../../07-economy-finance/reports/2026-11-economy-finance.md">07-economy-finance · 2026-11 月度报告</a> — 生活成本 / 税制 / 社保 / 汇率 / CPI</li><li><a href="../../08-visa-immigration/reports/2026-11-visa-immigration.md">08-visa-immigration · 2026-11 月度报告</a> — 在留资格 / 永住归化 / 家属 / 育成就労</li><li><a href="../../09-politics-law/reports/2026-11-politics-law.md">09-politics-law · 2026-11 月度报告</a> — 法律栈 / 维权渠道 / 在留风险与救济</li><li><a href="../../10-education-qualification/reports/2026-11-education-qualification.md">10-education-qualification · 2026-11 月度报告</a> — 驾照路径与费用 / 资格地图 / 教育投资</li><li><a href="../../11-language-japanese/reports/2026-11-language-japanese.md">11-language-japanese · 2026-11 月度报告</a> — 日语考试与学习路径</li><li><a href="../../12-culture-life/reports/2026-11-culture-life.md">12-culture-life · 2026-11 月度报告</a> — 生活文化 / 住房 / 防灾 / 医保</li><details class="diff-del-group"><summary>已更新 · 删除 1 处（点击展开）</summary><li><a href="../../13-regional-info/reports/2026-11-regional-info.md">13-regional-info · 2026-11 月度报告</a> — 地域选择框架 / 定居地档案模板</li></details><li class="diff-mod"><span class="diff-badge">已更新 · 修改</span><a href="../../13-regional-info/reports/2026-12-regional-info.md">13-regional-info · 2026-12 月度报告</a> — 地域选择框架 / 定居地档案模板（2026-12 期核验型轻运行）</li><li><a href="../../14-life-operations/reports/2026-11-life-operations.md">14-life-operations · 2026-11 月度报告</a> — 落地手续 / 住房 / 交通 / 通信 / 银行 / 水电</li><li><a href="../../15-health-wellbeing/reports/2026-11-health-wellbeing.md">15-health-wellbeing · 2026-11 月度报告</a> — 医保 / 就医 / 牙科精神科 / 心理 / 体检 / 介護</li><li><a href="../../16-exit-transition-return/reports/2026-11-exit-transition-return.md">16-exit-transition-return · 2026-11 月度报告</a> — 退出 / 转型 / 回国执行层</li><li><a href="../../17-migration-compliance/reports/2026-11-migration-compliance.md">17-migration-compliance · 2026-11 月度报告</a> — 中介资质核验 / 骗术图谱 / 合同与费用风险</li><li><a href="../../18-family-parenting/reports/2026-11-family-parenting.md">18-family-parenting · 2026-11 月度报告</a> — 家族滞在 / 保育 / 育儿补贴 / 婚姻与继承</li><li><a href="../../19-safety-disaster/reports/2026-11-safety-disaster.md">19-safety-disaster · 2026-11 月度报告</a> — 防灾准备 / 避难情报 / 治安与领事保护</li><li><a href="../../20-overseas-china/reports/2026-11-overseas-china.md">20-overseas-china · 2026-11 月度报告</a> — 护照 / 户籍 / 档案社保衔接 / 驾照转回 / 学历认证 （来源：来源主题报告，只读引用）</li><h3 id="_8">本主题登记册与件套</h3><li><a href="../data/decision_hub_registry.md">00-decision-hub · 指标登记册</a> — 五问指标状态 / 缺失清单 / 触发器状态</li><li><a href="../data/personal_profile.md">00-decision-hub · 个人参数档案</a> — 六维度参数与五问判定</li><li><a href="../data/decision_onepager.md">00-decision-hub · 决策一页纸</a> — Top 3 待办 + 缺失转待办台账</li><li><a href="../data/personal_finance_model.md">00-decision-hub · 个人财务模型</a> — 净储蓄率 / 回本周期</li><li><a href="../data/fact_cards.md">00-decision-hub · 事实卡片</a> — 高频共享数字单一源</li><li><a href="../data/decision_trees.md">00-decision-hub · 决策树</a> — 驾照转换 / 中介渠道</li><li><a href="../data/five_questions_view.md">00-decision-hub · 五问视图</a> — 决策者专属聚合视图</li><li><a href="../prompts/confidence-grade-standard.md">00-decision-hub · 置信度分级标准</a> — 来源 × 时效 × 核验三维分级</li><details class="diff-del-group"><summary>已更新 · 删除 1 处（点击展开）</summary><p>本报告为 v2026.11.17（2026-11 月度核验），数据基准 2026-11-17。本主题不新增一手来源，所有结论引用来源主题；缺失项显式标记，待来源主题更新后增量复核。</p></details><div class="diff-block diff-mod"><span class="diff-badge">已更新 · 修改</span><p>本报告为 v2026.12.01（2026-12 季度复核），数据基准 2026-12-01。本主题不新增一手来源，所有结论引用来源主题；缺失项显式标记，待来源主题更新后增量复核。</p></div><h2 id="s11" class="sec">自动验证结果</h2><details class="diff-del-group"><summary>已更新 · 删除 1 处（点击展开）</summary><p>数据基准日：2026-11-17　|　规则集：auto-verify v1.0　|　结论：通过（P0 0 / P1 0 / P2 0）
+规则明细：V1 交付物与文件可访问 pass｜V2 必填字段与要素 pass｜V3 格式合规 pass｜V4 数据准确性与一致性 pass｜V5 关键指标数值范围 pass
+验证日志：engine/report-audits/audit/verify/2026-11-decision-hub.json</p></details><div class="diff-block diff-mod"><span class="diff-badge">已更新 · 修改</span><p>数据基准日：2026-12-01　|　规则集：auto-verify v1.0　|　结论：通过（P0 0 / P1 0 / P2 0）
+规则明细：V1 交付物与文件可访问 pass｜V2 必填字段与要素 pass｜V3 格式合规 pass｜V4 数据准确性与一致性 pass｜V5 关键指标数值范围 pass
+验证日志：engine/report-audits/audit/verify/2026-12-decision-hub.json</p></div>
+</main>
+<footer class="footer" role="contentinfo" aria-label="页脚">
+  <p>赴日决策仪表盘 · 赴日决策仪表盘 · 2026-12 季度复核报告｜2026-12<br>
+  报告路径：00-decision-hub/reports/2026-12-decision-hub.html</p>
+  <p class="backlinks">
+    <a href="../../index.html#topic-00-decision-hub">← 返回主题</a>
+    <a href="../../index.html">返回首页</a>
+  </p>
+</footer>
+<script>
+(function () {
+  'use strict';
+  var main = document.getElementById('main-content');
+  var tgDiff = document.getElementById('tg-diff');
+  var tgDel = document.getElementById('tg-del');
+  if (main && tgDiff) {
+    tgDiff.addEventListener('click', function () {
+      var hide = main.classList.toggle('hide-diff');
+      tgDiff.textContent = hide ? '显示更新标记' : '隐藏更新标记';
+    });
+  }
+  if (tgDel) {
+    tgDel.addEventListener('click', function () {
+      var open = tgDel.getAttribute('data-open') === '1';
+      var groups = document.querySelectorAll('details.diff-del-group');
+      for (var i = 0; i < groups.length; i++) groups[i].open = !open;
+      tgDel.setAttribute('data-open', open ? '0' : '1');
+      tgDel.textContent = open ? '展开全部删除' : '收起全部删除';
+    });
+  }
+})();
+</script>
+</body>
+</html>
