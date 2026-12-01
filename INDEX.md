@@ -1,6 +1,6 @@
 # 日本生活与工作 · 报告索引
 
-> 最近生成：2026-12-01 11:03 UTC（由 engine/tools/build_index.py 自动维护）
+> 最近生成：2026-12-01 11:14 UTC（由 engine/tools/build_index.py 自动维护）
 
 ## 20-overseas-china
 
@@ -12,7 +12,7 @@
 
 | 月份 | 周期 | 报告 | 标题 | 更新时间 (UTC) |
 |---|---|---|---|---|
-| 2026-12 | 月度 | [2026-12-safety-disaster.html](19-safety-disaster/reports/2026-12-safety-disaster.html) | 防灾·安全·治安 · 2026-12 月度报告 | 2026-12-01 08:50 |
+| 2026-12 | 月度 | [2026-12-safety-disaster.html](19-safety-disaster/reports/2026-12-safety-disaster.html) | 防灾·安全·治安 · 2026-12 月度报告 | 2026-12-01 11:09 |
 | 2026-11 | 月度 | [2026-11-safety-disaster.html](19-safety-disaster/reports/2026-11-safety-disaster.html) | 防灾·安全·治安 · 2026-11 月度报告 | 2026-12-01 11:02 |
 ## 18-family-parenting
 
@@ -48,7 +48,7 @@
 
 | 月份 | 周期 | 报告 | 标题 | 更新时间 (UTC) |
 |---|---|---|---|---|
-| 2026-12 | 月度 | [2026-12-regional-info.html](13-regional-info/reports/2026-12-regional-info.html) | 日本地域信息 · 2026-12 月度报告 | 2026-12-01 08:50 |
+| 2026-12 | 月度 | [2026-12-regional-info.html](13-regional-info/reports/2026-12-regional-info.html) | 日本地域信息 · 2026-12 月度报告 | 2026-12-01 11:09 |
 | 2026-11 | 月度 | [2026-11-regional-info.html](13-regional-info/reports/2026-11-regional-info.html) | 日本地域信息 · 2026-11 月度报告 | 2026-12-01 11:02 |
 ## 12-culture-life
 
@@ -90,19 +90,19 @@
 
 | 月份 | 周期 | 报告 | 标题 | 更新时间 (UTC) |
 |---|---|---|---|---|
-| 2026-12 | 月度 | [2026-12-industry-technology.html](06-industry-technology/reports/2026-12-industry-technology.html) | 日本技术与数字化 · 2026-12 年度报告（年度刷新） | 2026-12-01 08:50 |
+| 2026-12 | 月度 | [2026-12-industry-technology.html](06-industry-technology/reports/2026-12-industry-technology.html) | 日本技术与数字化 · 2026-12 年度报告（年度刷新） | 2026-12-01 11:09 |
 | 2026-11 | 月度 | [2026-11-industry-technology.html](06-industry-technology/reports/2026-11-industry-technology.html) | 日本技术与数字化 · 2026-11 月度报告 | 2026-12-01 11:02 |
 ## 05-industry-autonomous
 
 | 月份 | 周期 | 报告 | 标题 | 更新时间 (UTC) |
 |---|---|---|---|---|
-| 2026-12 | 月度 | [2026-12-industry-autonomous.html](05-industry-autonomous/reports/2026-12-industry-autonomous.html) | 日本自动驾驶与自动化 · 2026-12 年度报告（年度刷新） | 2026-12-01 08:50 |
+| 2026-12 | 月度 | [2026-12-industry-autonomous.html](05-industry-autonomous/reports/2026-12-industry-autonomous.html) | 日本自动驾驶与自动化 · 2026-12 年度报告（年度刷新） | 2026-12-01 11:09 |
 | 2026-11 | 月度 | [2026-11-industry-autonomous.html](05-industry-autonomous/reports/2026-11-industry-autonomous.html) | 日本自动驾驶与自动化 · 2026-11 月度报告 | 2026-12-01 11:02 |
 ## 04-industry-logistics
 
 | 月份 | 周期 | 报告 | 标题 | 更新时间 (UTC) |
 |---|---|---|---|---|
-| 2026-12 | 月度 | [2026-12-industry-logistics.html](04-industry-logistics/reports/2026-12-industry-logistics.html) | 日本物流行业 · 2026-12 年度报告（年度刷新） | 2026-12-01 08:50 |
+| 2026-12 | 月度 | [2026-12-industry-logistics.html](04-industry-logistics/reports/2026-12-industry-logistics.html) | 日本物流行业 · 2026-12 年度报告（年度刷新） | 2026-12-01 11:09 |
 | 2026-11 | 月度 | [2026-11-industry-logistics.html](04-industry-logistics/reports/2026-11-industry-logistics.html) | 日本物流行业 · 2026-11 月度报告 | 2026-12-01 11:02 |
 ## 03-career-management
 
@@ -126,5 +126,5 @@
 
 | 月份 | 周期 | 报告 | 标题 | 更新时间 (UTC) |
 |---|---|---|---|---|
-| 2026-12 | 月度 | [2026-12-decision-hub.html](00-decision-hub/reports/2026-12-decision-hub.html) | 赴日决策仪表盘 · 2026-12 季度复核报告 | 2026-12-01 08:50 |
+| 2026-12 | 月度 | [2026-12-decision-hub.html](00-decision-hub/reports/2026-12-decision-hub.html) | 赴日决策仪表盘 · 2026-12 季度复核报告 | 2026-12-01 11:09 |
 | 2026-11 | 月度 | [2026-11-decision-hub.html](00-decision-hub/reports/2026-11-decision-hub.html) | 赴日决策仪表盘 · 2026-11 月度报告 | 2026-12-01 11:02 |
