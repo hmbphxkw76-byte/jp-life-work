@@ -1,14 +1,14 @@
-# 流水线状态 · 2026-11
+# 流水线状态 · 2026-12
 
-- 周期：2026-11
+- 周期：2026-12
 - 阻塞：S2_author
 
 ## 阶段进度
 
 | 阶段 | 状态 | 完成时间 |
 |---|---|---|
-| S0_detect | completed | 2026-11-23T02:43:04+00:00 |
-| S1_plan | completed | 2026-11-23T02:43:04+00:00 |
+| S0_detect | completed | 2026-12-01T18:06:03+00:00 |
+| S1_plan | completed | 2026-12-01T18:06:03+00:00 |
 | S2_author | pending | — |
 | S3_build | — | — |
 | S4_audit | — | — |
@@ -16,9 +16,9 @@
 
 ## 审计状态分布
 
-- 报告总数：21
-- audited：21
+- 报告总数：42
+- audited：42
 
 ## 最近心跳
 
-- scheduled-report-tasks / success @ 2026-11-23T02:36:48+00:00
+- audit-sampling / success @ 2026-12-01T17:27:12+00:00
