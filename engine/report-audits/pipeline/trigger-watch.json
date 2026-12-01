@@ -1,5 +1,5 @@
 {
-  "period": "2026-11",
+  "period": "2026-12",
   "window_due": [],
   "stale": [],
   "candidates": [
@@ -26,6 +26,31 @@
       "source": "01-ssw-driver/data/ssw_driver_indicator_registry.md",
       "keywords": [
         "倒计时"
+      ]
+    },
+    {
+      "topic": "01-ssw-driver",
+      "trigger": "本期核验（2026-12-01）：① 观察项：本期未复查 ssw.go.jp（月度扫描顺延），维持不影响结论；② 首要触发器：尝试访问 ISA 统计/受入见込数页面未取得（站点路径未获取、检索无果），**未确认 10 月分速报是否发布**，沿用 2026-08 末值（843 / 438,128 / 23,348），待下月复核；③ 2027-04-01 两项要件倒计时未触发（尚早）",
+      "source": "01-ssw-driver/data/ssw_driver_indicator_registry.md",
+      "keywords": [
+        "倒计时",
+        "未取得"
+      ]
+    },
+    {
+      "topic": "08-visa-immigration",
+      "trigger": "唯一观察项：ISA 9 月末速报截至 2026-12-01 未发布（2026-11-06 换版仍为 8 月末）；ssw.go.jp 24,500 旧值线索复核未再现",
+      "source": "08-visa-immigration/data/visa_immigration_indicator_registry.md",
+      "keywords": [
+        "未发布"
+      ]
+    },
+    {
+      "topic": "09-politics-law",
+      "trigger": "唯一观察项：食品消费税减税法案参议院审议动向（仅中文媒体线索，未取得官方确认）；第 16 回有識者会議 議事要旨・議事録仍未掲載",
+      "source": "09-politics-law/data/politics_law_indicator_registry.md",
+      "keywords": [
+        "未取得"
       ]
     }
   ]
