@@ -1,6 +1,6 @@
 # 日本 医疗·健康·心理 周期更新提示词（职业就业调研型）
 
-> **用途**：本业务线的**季度复核 / 事件触发复核**。
+> **用途**：本业务线的**月更复核**——每次月更产出当月报告（事件触发升级对应模块）。
 > **继承声明（四层体系）**：本文件 = [通用基座](../../engine/report_templates/prompt-generic-base.md) × [监测报告通用规范](../../engine/report_templates/monitoring-common-spec.md) × [职业就业调研型周期模板](../../engine/report_templates/employment-research/prompt-update-template.md) × [业务专属配置](./business-config.md)。冲突时以本文件为准。
 
 ---
@@ -9,7 +9,7 @@
 
 ```
 {{CURRENT_DATE}}         = 本次执行日期
-{{CADENCE}}              = 季 / 年
+{{CADENCE}}              = 月（每月）
 {{PREVIOUS_REPORT_PATH}} = reports/ 中最近一期同周期报告
 {{BASELINE_REPORT_PATH}} = reports/{{YYYY-MM}}-<slug>.md
 {{OUTPUT_PATH}}          = reports/{{YYYY-MM}}-<slug>.md 或 reports/{{YYYY-MM}}-<slug>.md
@@ -23,7 +23,7 @@
 
 1. 读 `{{PREVIOUS_REPORT_PATH}}` 与基线，继承「已修正事实清单」全部条目（防回退）。
 2. 读登记册活值，逐项核对 8 项追踪指标，填写「是否更新」。
-3. 按触发器判定是否启动；无触发且窗口未到 → 降级为核验型轻运行，不重写报告。
+3. 月更即产出当月报告；按触发器判定更新深度，无实质更新在正文标注「本期无更新」，已核实结论不重写。
 4. 命中触发器 → 刷新对应模块；冲突口径并列，无法核实项列「⚠ 待核实」。
 5. 回写登记册与报告变更摘要；落盘 md + HTML。
 

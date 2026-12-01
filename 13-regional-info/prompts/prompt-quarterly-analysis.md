@@ -1,7 +1,7 @@
 # 日本 · 地域信息 · 季度分析提示词（市场指标监测型）
 
-> **用途**：周期性（每季度）刷新季度分析报告。对监测主题做多维全景研判，更新地域差对比、决策输入与观察清单，完成数据治理与下季度观察清单。
-> **产出**：季度报告落盘 `{{OUTPUT_PATH}}`（`reports/{{YYYY-MM}}-<slug>.md` + 同名 HTML）。
+> **用途**：自 2026-12 起季度专项并入月更，本提示词不单独产出，保留为方法参考；季度全景研判方法在月更时按需执行。
+> **产出**：自 2026-12 起并入月度报告（`reports/{{YYYY-MM}}-<slug>.md` + 同名 HTML），不单独产出。
 >
 > **继承声明（四层体系）**：本文件 = [通用基座](../../engine/report_templates/prompt-generic-base.md) × [监测报告通用规范](../../engine/report_templates/monitoring-common-spec.md) × [季度报告类型模板（市场指标监测型）](../../engine/report_templates/market-monitoring/prompt-quarterly-analysis-template.md) × [业务专属配置](./business-config.md)。冲突时以本文件为准。
 
@@ -12,7 +12,7 @@
 ```
 {{CURRENT_DATE}}         = 本次执行日期，格式 YYYY-MM-DD
 {{QUARTER}}              = 被分析季度，自然季（如 2027-Q1）
-{{PREVIOUS_REPORT_PATH}} = 上一期季度报告路径（首期季度为空，仅锚定基线）
+{{PREVIOUS_REPORT_PATH}} = 上一期月度报告路径（如无则空，仅锚定基线）
 {{BASELINE_REPORT_PATH}} = reports/{{YYYY-MM}}-<slug>.md
 {{REGISTRY_PATH}}        = data/regional_indicator_registry.md
 {{OUTPUT_PATH}}          = reports/{{YYYY-MM}}-<slug>.md
@@ -21,7 +21,7 @@
 
 固定值（不填，读自业务配置第一节）：`{{REGION}}`、`{{TOPIC}}`、`{{FRESHNESS_PRIORITY}}`、`{{SOURCE_LANGUAGE_RULE}}`、`{{REPO_RAW_URL_BASE}}`。
 
-**任务目标**：完成季度全景研判闭环；按[业务配置第七节](./business-config.md)「季度」触发器判定；无触发且窗口未到时不启动，不得虚构变化。
+**任务目标**：完成季度全景研判闭环；自 2026-12 起并入月更节奏（月更必出当月报告），本提示词不单独产出，不得虚构变化。
 
 ---
 
@@ -67,9 +67,9 @@
 
 ## 七、渲染与交付
 
-- 交付格式：md + 同目录自包含 HTML；季度报告含顶部导航（`.report-nav`），`.nav-url` = `{{REPO_RAW_URL_BASE}}` + `/reports/{本期文件名}`。
+- 交付格式：md + 同目录自包含 HTML；并入月更报告（含顶部导航（`.report-nav`），`.nav-url` = `{{REPO_RAW_URL_BASE}}` + `/reports/{本期文件名}`。
 - HTML 须通过 `lint_reports.py` 标签配对校验。
-- 基线报告常驻 `reports/` 顶层不归档；季度报告按保留策略执行（保留 8 期，超出移入 `reports/archives/`）。
+- 基线报告常驻 `reports/` 顶层不归档；月度报告保留近 18 个自然月（由 `report_cycles.py` 按 overrides 强制识别），超出移入 `reports/archives/`。
 
 ## 八、质量自检（通用清单之外的本主题专属项）
 
@@ -92,3 +92,4 @@
 | 版本 | 日期 | 变更 | 说明 |
 |---|---|---|---|
 | v1.0 | 2026-11-13 | 初始版本 | 依市场指标监测型季度模板实例化；承接原 `prompt-regional-update.md` 的触发器与模块更新要点，改按月 / 季 / 年三周期组织 |
+| v1.1 | 2026-12-01 | 节拍统一 | 月更必出：季度专项并入月更，不单独产出；本文件保留为方法参考 |

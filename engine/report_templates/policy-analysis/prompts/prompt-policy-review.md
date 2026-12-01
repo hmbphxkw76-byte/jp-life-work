@@ -1,7 +1,7 @@
-# {{REGION}} · {{TOPIC}} · 政策解读提示词（政策法规解读型 · 泛用版 · 事件触发 + 年度复盘）
+# {{REGION}} · {{TOPIC}} · 政策解读提示词（政策法规解读型 · 泛用版 · 月更必出）
 
-> **用途**：事件触发单份解读（新政策 / 修订 / 配套细则出台后）与年度台账复盘统一入口。泛用版业务提示词：建新业务线时复制本文件至 `{TOPIC_DIR}/prompts/`，替换变量与 TODO 后即可运行。
-> **产出**：单份解读件 `{{OUTPUT_PATH}}`（`reports/{{YYYY-MM-DD}}-<主题>.md`）或年度复盘（`reports/{{YYYY-MM}}-<slug>.md` + 台账年度新版 `{{OUTPUT_REGISTRY}}` 另存不覆盖）。解读件由 `compliance_check.py` 按事件件（event）识别，validate 对非月度正则仅 WARN 不阻断，属预期。
+> **用途**：月更复核与事件触发解读统一入口（每次月更产出当月报告，无新政策 / 修订时标注「本期无更新」）。泛用版业务提示词：建新业务线时复制本文件至 `{TOPIC_DIR}/prompts/`，替换变量与 TODO 后即可运行。
+> **产出**：当月报告 `{{OUTPUT_PATH}}`（`reports/{{YYYY-MM}}-<slug>.md`）；事件触发解读并入当月报告（命名不在标准正则内时 `validate.py` 仅 WARN 不阻断，属预期）。
 >
 > **继承声明（四层体系）**：本文件 = [通用基座](../../engine/report_templates/prompt-generic-base.md) × [监测报告通用规范](../../engine/report_templates/monitoring-common-spec.md) × [事件触发解读类型模板（政策法规解读型）](../../engine/report_templates/policy-analysis/prompt-policy-review-template.md) × 业务专属配置（实例化后为 `./business-config.md`；泛用版暂缺，业务项以 TODO 标注）。冲突时以业务提示词（即本文件实例化版）为准。
 
@@ -12,22 +12,21 @@
 ```
 {{REGION}} / {{TOPIC}}    = 固定值，见实例化后的 business-config.md
 {{CURRENT_DATE}}          = 本次执行日期，格式 YYYY-MM-DD
-{{TRIGGER_TYPE}}          = 本次触发类型（新政策 / 修订 / 细则 / 年度复盘，TODO）
+{{TRIGGER_TYPE}}          = 本次触发类型（新政策 / 修订 / 细则 / 月度常规，TODO）
 {{BASELINE_REPORT_PATH}}  = reports/{{YYYY-MM}}-<slug>.md
-{{PREVIOUS_REPORT_PATH}}  = 上期解读 / 复盘路径（如无则空，仅锚定基线）
+{{PREVIOUS_REPORT_PATH}}  = 上一期月度报告路径（如无则空，仅锚定基线）
 {{REGISTRY_PATH}}         = data/（TODO：政策台账文件名）
 {{OUTPUT_PATH}}           = 由 {{TRIGGER_TYPE}} 决定（见用途）
-{{OUTPUT_REGISTRY}}       = 年度复盘时填写（台账年度新版路径）
 {{REPORT_VERSION}}        = 本次版本号，格式 vYYYY.MM.DD
 ```
 
-**任务目标**：完成「原文回溯 → 逐条解读 → 影响评估 → 台账更新」闭环；新政策先登记发布与生效日期、官方 URL 后才可进入解读；征求意见稿登记但标注「非最终文本，以正式发布为准」；无触发时不启动新解读，台账标注「截至 {{CURRENT_DATE}} 无更新」。
+**任务目标**：完成「原文回溯 → 逐条解读 → 影响评估 → 台账更新」闭环；新政策先登记发布与生效日期、官方 URL 后才可进入解读；征求意见稿登记但标注「非最终文本，以正式发布为准」；无触发时不另行产出解读件，月更照常产出当月报告并在正文标注「本期无更新」。
 
 ---
 
 ## 一、节拍与触发
 
-事件触发解读 + 年度台账复盘设计见[事件触发解读类型模板第一节](../../engine/report_templates/policy-analysis/prompt-policy-review-template.md)；监测触发器清单（TODO：`渠道 / 政策名称 → 动作`）由业务配置维护。
+月度复核 + 事件触发解读设计见[周期更新与事件触发解读类型模板第一节](../../engine/report_templates/policy-analysis/prompt-policy-review-template.md)；监测触发器清单（TODO：`渠道 / 政策名称 → 动作`）由业务配置维护。
 
 ## 二、项目专属硬性约束
 
@@ -66,3 +65,4 @@
 | 版本 | 日期 | 变更 | 说明 |
 |---|---|---|---|
 | v1.0 | 2026-11-13 | 初始版本 | 从 business-prompt-scaffold.md 拆出独立泛用版政策解读提示词 |
+| v1.1 | 2026-12-01 | 节拍统一 | 月更必出：每月产出当月报告；「事件触发 + 年度台账复盘」旧口径废止 |

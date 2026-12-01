@@ -1,9 +1,9 @@
-# 日本 · 技术与数字化 · 年度刷新提示词（行业深度研究型）
+# 日本 · 技术与数字化 · 周期更新提示词（行业深度研究型）
 
-> **用途**：每年固定窗口对技术与数字化全景做全量刷新；行业结构性事件触发器命中时提前插刷对应模块。可直接复制，替换顶部变量后提交给 AI 执行。
-> **产出**：刷新版报告落盘 `{{OUTPUT_PATH}}`（`reports/{{YYYY-MM}}-<slug>.md` + 同名 HTML）；插刷件 `reports/{{YYYY-MM}}-<slug>.md`（命名不在标准正则内，validate 仅 WARN 不阻断，属预期）。
+> **用途**：每月月更时产出当月报告，对技术与数字化全景做核验与增量刷新；行业结构性事件触发器命中时升级对应模块。可直接复制，替换顶部变量后提交给 AI 执行。
+> **产出**：月更当月报告落盘 `{{OUTPUT_PATH}}`（`reports/{{YYYY-MM}}-<slug>.md` + 同名 HTML）；事件触发解读并入当月报告，不另出插刷件。
 >
-> **继承声明（四层体系）**：本文件 = [通用基座](../../engine/report_templates/prompt-generic-base.md) × [监测报告通用规范](../../engine/report_templates/monitoring-common-spec.md) × [年度刷新类型模板（行业深度研究型）](../../engine/report_templates/industry-research/prompt-annual-refresh-template.md) × [业务专属配置](./business-config.md)。冲突时以本文件为准。
+> **继承声明（四层体系）**：本文件 = [通用基座](../../engine/report_templates/prompt-generic-base.md) × [监测报告通用规范](../../engine/report_templates/monitoring-common-spec.md) × [周期更新类型模板（行业深度研究型）](../../engine/report_templates/industry-research/prompt-annual-refresh-template.md) × [业务专属配置](./business-config.md)。冲突时以本文件为准。
 
 ---
 
@@ -11,20 +11,20 @@
 
 ```
 {{CURRENT_DATE}}         = 本次执行日期，格式 YYYY-MM-DD
-{{PREVIOUS_REPORT_PATH}} = 上一年度刷新版路径（首年刷新时为空，仅锚定基线）
+{{PREVIOUS_REPORT_PATH}} = 上一期月度报告路径（首月为空，仅锚定基线）
 {{BASELINE_REPORT_PATH}} = reports/{{YYYY-MM}}-<slug>.md
 {{REGISTRY_PATH}}        = data/technology_industry_indicator_registry.md
 {{OUTPUT_PATH}}          = reports/{{YYYY-MM}}-<slug>.md
 {{REPORT_VERSION}}       = 本次版本号，格式 vYYYY.MM.DD
 ```
 
-**任务目标**：完成「口径复核 → 数据刷新 → 格局更新 → 趋势复判」闭环；上年趋势判断逐条对照实际进展（命中 / 部分命中 / 未命中），复判结论与依据并列，**上年判断原文保留不删除**；继承已修正事实清单；无触发且窗口未到时不启动，不得虚构变化。
+**任务目标**：完成「口径复核 → 数据刷新 → 格局更新 → 趋势复判」闭环；上年趋势判断逐条对照实际进展（命中 / 部分命中 / 未命中），复判结论与依据并列，**上年判断原文保留不删除**；继承已修正事实清单；无实质更新时如实标注「本期无更新」，不得虚构变化。
 
 ---
 
 ## 一、节拍与触发
 
-年度刷新 + 重大事件插刷设计见[年度刷新类型模板第一节](../../engine/report_templates/industry-research/prompt-annual-refresh-template.md)。业务触发器清单（`事件 → 受影响模块`）见[业务配置第七节](./business-config.md)：
+月度更新 + 重大事件触发（并入当月报告）设计见[周期更新类型模板第一节](../../engine/report_templates/industry-research/prompt-annual-refresh-template.md)。业务触发器清单（`事件 → 受影响模块`）见[业务配置第七节](./business-config.md)：
 
 ```
 - 物流 DX 政策 / 补贴新动向 → 01
@@ -55,7 +55,7 @@
 
 ## 四、基线锚定与防回退
 
-- 读取 `{{PREVIOUS_REPORT_PATH}}`（首年刷新为空）与 `{{BASELINE_REPORT_PATH}}`，继承结构与全部已核实结论。
+- 读取 `{{PREVIOUS_REPORT_PATH}}`（首月为空）与 `{{BASELINE_REPORT_PATH}}`，继承结构与全部已核实结论。
 - 逐条继承「已修正事实清单」，产生修正后追加（格式见[通用基座第五节](../../engine/report_templates/prompt-generic-base.md)）；严禁重新引入已被推翻的说法；无来源不得入清单。
 - 上年趋势判断逐条复判，原文保留；不得删除或改写上年判断。
 
@@ -72,9 +72,9 @@
 
 ## 七、渲染与交付
 
-- 交付格式：md + 同目录自包含 HTML；年度刷新报告含顶部九锚点导航（`.report-nav`），`.nav-url` = `{{REPO_RAW_URL_BASE}}` + `/reports/{本期文件名}`。
+- 交付格式：md + 同目录自包含 HTML；月度报告含顶部九锚点导航（`.report-nav`），`.nav-url` = `{{REPO_RAW_URL_BASE}}` + `/reports/{本期文件名}`。
 - HTML 须通过 `lint_reports.py` 标签配对校验。
-- 基线报告常驻 `reports/` 顶层不归档；年度刷新版按保留策略执行（年度保留 5 期，超出移入 `reports/archives/`）。
+- 基线报告常驻 `reports/` 顶层不归档；月度报告保留近 18 个自然月（由 `report_cycles.py` 按 overrides 强制识别），超出移入 `reports/archives/`。
 
 ## 八、质量自检（通用清单之外的本主题专属项）
 
@@ -100,4 +100,5 @@
 
 | 版本 | 日期 | 变更 | 说明 |
 |---|---|---|---|
-| v1.0 | 2026-11-13 | 初始版本 | 依行业深度研究型年度刷新模板实例化；承接原 `prompt-technology-industry-update.md` 的触发器和章节更新要点，改按基线/年度刷新节拍组织 |
+| v1.0 | 2026-11-13 | 初始版本 | 依行业深度研究型年度刷新模板实例化；承接原 `prompt-technology-industry-update.md` 的触发器和章节更新要点 |
+| v1.1 | 2026-12-01 | 节拍统一 | 月更必出：每月产出当月报告；原「基线 / 年度刷新」两档节拍废止 |

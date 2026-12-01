@@ -109,15 +109,15 @@ report_templates/
 
 | 类型 ID | 类型名称 | 基线模板 | 周期模板 | 节拍设计 | 已接入业务线 |
 |---|---|---|---|---|---|
-| market-monitoring | 市场指标监测型 | prompt-baseline-setup-template.md | monthly / quarterly / annual（三份独立） | 月 / 季 / 年三周期 | 13-regional-info, 19-safety-disaster |
-| employment-research | 职业就业调研型 | prompt-baseline-setup-template.md | prompt-update-template.md（一份覆盖三档节拍） | 季度主节拍 + 事件触发；月度核验轻运行；年度复盘 | 00-decision-hub, 01-ssw-driver, 02-career-driver, 03-career-management, 07-economy-finance, 10-education-qualification, 11-language-japanese, 12-culture-life, 14-life-operations, 15-health-wellbeing, 17-migration-compliance, 18-family-parenting |
+| market-monitoring | 市场指标监测型 | prompt-baseline-setup-template.md | monthly / quarterly / annual（三份独立） | 月度必出（月更产出当月报告；来源按各自发布节奏核对） | 13-regional-info, 19-safety-disaster |
+| employment-research | 职业就业调研型 | prompt-baseline-setup-template.md | prompt-update-template.md（一份覆盖月更必出 + 事件插刷） | 月度必出（每月产出当月报告）+ 事件触发插刷 | 00-decision-hub, 01-ssw-driver, 02-career-driver, 03-career-management, 07-economy-finance, 10-education-qualification, 11-language-japanese, 12-culture-life, 14-life-operations, 15-health-wellbeing, 17-migration-compliance, 18-family-parenting |
 | competitive-intelligence | 竞争情报监测型 | prompt-baseline-setup-template.md | prompt-monthly-update-template.md（覆盖两档） | 月度主更新（动态矩阵刷新）+ 事件触发升级 | 暂无 |
 | sentiment-monitoring | 舆情传播监测型 | prompt-baseline-setup-template.md | prompt-monthly-update-template.md（覆盖两档） | 月度舆情月报 + 事件触发预警升级 | 暂无 |
 | consumer-research | 消费者·用户调研型 | prompt-baseline-setup-template.md | prompt-study-template.md（项目制） | 项目制专题调研 + 年度满意度复测 | 暂无 |
-| industry-research | 行业深度研究型 | prompt-baseline-setup-template.md | prompt-annual-refresh-template.md | 一次性深度全景 + 年度刷新（重大事件可插刷） | 04-industry-logistics, 05-industry-autonomous, 06-industry-technology |
+| industry-research | 行业深度研究型 | prompt-baseline-setup-template.md | prompt-annual-refresh-template.md | 基线 + 月度必出（每月产出当月报告；重大事件插刷深化） | 04-industry-logistics, 05-industry-autonomous, 06-industry-technology |
 | market-sizing | 市场规模测算与预测型 | prompt-baseline-setup-template.md | prompt-annual-refresh-template.md | 一次性测算建模 + 年度假设刷新与回测（失效信号可插刷） | 暂无 |
 | investment-research | 投资分析与尽调型 | prompt-baseline-setup-template.md | prompt-target-update-template.md | 首次覆盖 + 定期复核 + 事件触发结论修订 | 暂无 |
-| policy-analysis | 政策法规解读型 | prompt-baseline-setup-template.md | prompt-policy-review-template.md（覆盖两档） | 事件触发单份解读 + 年度台账复盘 | 08-visa-immigration, 09-politics-law, 16-exit-transition-return, 20-overseas-china |
+| policy-analysis | 政策法规解读型 | prompt-baseline-setup-template.md | prompt-policy-review-template.md（覆盖月更必出） | 月度必出（每月产出当月报告；事件触发解读并入当月） | 08-visa-immigration, 09-politics-law, 16-exit-transition-return, 20-overseas-china |
 | feasibility-study | 可行性与市场进入型 | prompt-baseline-setup-template.md | prompt-study-template.md（项目制） | 项目制一次性论证 + 项目复盘 | 暂无 |
 | flash-commentary | 快评·事件点评型 | prompt-baseline-setup-template.md（机制文档） | prompt-flash-note-template.md | 事件触发 72h 快评（基线期为机制建立，不出正文） | 暂无 |
 | whitepaper | 白皮书·专题深度型 | prompt-baseline-setup-template.md | prompt-topic-study-template.md（选题制） | 新选题白皮书 + 年度系列篇 + 框架修订篇 | 暂无 |
@@ -182,3 +182,4 @@ report_templates/
 | v1.29 | 2026-11-17 | 交叉核查校准 | 校准 v1.5 泛用版计数（23→22）与 v1.27 主题目录数（20→21）；补齐根部活文档版本记录 |
 | v1.30 | 2026-11-18 | 取消周报节拍 | 移除 trend-weekly 类型目录与注册（13 类→12 类）；_common.py 删除 WEEKLY_RE 与 weekly 周期；compliance-rules.json 移除 weekly 骨架；update_planner 移除 prompt-weekly-monitor；report-classification 降为六族十二类 |
 | v1.31 | 2026-11-18 | P0-9 置信度分级通用化 | 新增根部 `confidence-grade-standard.md`（来源 S/A/B/C × 时效 新/中/旧 × 核验 已核验/部分核验/待核实 → 两位分级码）；`prompt-generic-base.md` 增「必需要素齐全」硬性约束与自检项；`engine/tools/structure_check.py` 提供报告必需要素结构门禁（数据可靠性与局限 / 置信度标注 / 信息差与未核验清单 / 决策建议），接入 validate.yml 与 audit_check L2（E9–E11）；21 份 2026-11 报告补齐必需要素章节 |
+| v1.32 | 2026-12-01 | 全主题月更必出 | report-cycles.json overrides 强制 21 主题 primary=monthly；employment / industry / policy / market-monitoring 四类节拍统一为「每月产出当月报告」，政策型改为「月度必出（事件解读并入当月）」；旧「三档节拍 / 年度刷新 / 年度台账复盘」口径废止 |

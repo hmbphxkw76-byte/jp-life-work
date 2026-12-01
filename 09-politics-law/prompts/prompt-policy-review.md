@@ -1,7 +1,7 @@
-# 日本 · 政治与法规 · 事件触发解读 / 年度台账复盘提示词（政策法规解读型）
+# 日本 · 政治与法规 · 月更复核与事件触发解读提示词（政策法规解读型）
 
-> **用途**：事件触发单份解读（新政策 / 修订 / 配套细则出台后）与年度台账复盘统一入口。可直接复制，替换顶部变量后提交给 AI 执行。
-> **产出**：单份解读件 `{{OUTPUT_PATH}}`（`reports/{{YYYY-MM}}-<slug>.md` + 同名 HTML）或年度台账复盘（`reports/{{YYYY-MM}}-<slug>.md` + 同名 HTML）。解读件命名不在标准正则内，validate 仅 WARN 不阻断，属预期。
+> **用途**：月更复核与事件触发解读统一入口（每次月更产出当月报告，无新政策 / 修订时标注「本期无更新」）。可直接复制，替换顶部变量后提交给 AI 执行。
+> **产出**：当月报告落盘 `{{OUTPUT_PATH}}`（`reports/{{YYYY-MM}}-<slug>.md` + 同名 HTML）；事件触发解读并入当月报告。解读件命名不在标准正则内时 validate 仅 WARN 不阻断，属预期。
 >
 > **继承声明（四层体系）**：本文件 = [通用基座](../../engine/report_templates/prompt-generic-base.md) × [监测报告通用规范](../../engine/report_templates/monitoring-common-spec.md) × [事件触发解读类型模板（政策法规解读型）](../../engine/report_templates/policy-analysis/prompt-policy-review-template.md) × [业务专属配置](./business-config.md)。冲突时以本文件为准。
 
@@ -11,8 +11,8 @@
 
 ```
 {{CURRENT_DATE}}         = 本次执行日期，格式 YYYY-MM-DD
-{{TRIGGER_TYPE}}         = 本次触发类型（新政策 / 修订 / 细则 / 年度台账复盘）
-{{PREVIOUS_REPORT_PATH}} = 上期解读 / 复盘路径（如无则空，仅锚定基线）
+{{TRIGGER_TYPE}}         = 本次触发类型（新政策 / 修订 / 细则 / 月度常规）
+{{PREVIOUS_REPORT_PATH}} = 上一期月度报告路径（如无则空，仅锚定基线）
 {{BASELINE_REPORT_PATH}} = reports/{{YYYY-MM}}-<slug>.md
 {{REGISTRY_PATH}}        = data/politics_law_indicator_registry.md
 {{OUTPUT_PATH}}          = reports/{{YYYY-MM}}-<slug>.md 或 reports/{{YYYY-MM}}-<slug>.md
@@ -21,13 +21,13 @@
 
 固定值（不填，读自业务配置第一节）：`{{REGION}}`、`{{TOPIC}}`、`{{FRESHNESS_PRIORITY}}`、`{{SOURCE_LANGUAGE_RULE}}`、`{{REPO_RAW_URL_BASE}}`。
 
-**任务目标**：完成「原文回溯 → 逐条解读 → 影响评估 → 台账更新」闭环；新政策先登记发布与生效日期、官方 URL 后才可进入解读；征求意见稿登记但标注「非最终文本，以正式发布为准」；无触发时不启动新解读，台账标注「截至 {{CURRENT_DATE}} 无更新」。
+**任务目标**：完成「原文回溯 → 逐条解读 → 影响评估 → 台账更新」闭环；新政策先登记发布与生效日期、官方 URL 后才可进入解读；征求意见稿登记但标注「非最终文本，以正式发布为准」；月更时产出当月报告（无新政策 / 修订时正文标注「本期无更新」），台账同步标注。
 
 ---
 
 ## 一、节拍与触发
 
-事件触发解读 + 年度台账复盘设计见[事件触发解读类型模板第一节](../../engine/report_templates/policy-analysis/prompt-policy-review-template.md)。业务触发器清单（`事件 → 受影响模块`）见[业务配置第七节](./business-config.md)：
+月更复核 + 事件触发解读设计见[事件触发解读类型模板第一节](../../engine/report_templates/policy-analysis/prompt-policy-review-template.md)。业务触发器清单（`事件 → 受影响模块`）见[业务配置第七节](./business-config.md)：
 
 ```
 - 入管法 / 相关法令改正（e-Gov 公布） → 01 在留法规框架
@@ -75,9 +75,9 @@
 
 ## 七、渲染与交付
 
-- 交付格式：md + 同目录自包含 HTML；年度台账复盘报告含顶部九锚点导航（`.report-nav`），`.nav-url` = `{{REPO_RAW_URL_BASE}}` + `/reports/{本期文件名}`。
+- 交付格式：md + 同目录自包含 HTML；当期报告含顶部九锚点导航（`.report-nav`），`.nav-url` = `{{REPO_RAW_URL_BASE}}` + `/reports/{本期文件名}`。
 - HTML 须通过 `lint_reports.py` 标签配对校验。
-- 基线报告常驻 `reports/` 顶层不归档；解读件按保留策略执行（年度复盘保留 5 期，超出移入 `reports/archives/`）。
+- 基线报告常驻 `reports/` 顶层不归档；月度报告保留近 18 个自然月（由 `report_cycles.py` 按 overrides 强制识别），超出移入 `reports/archives/`。
 
 ## 八、质量自检（通用清单之外的本主题专属项）
 
@@ -103,4 +103,5 @@
 
 | 版本 | 日期 | 变更 | 说明 |
 |---|---|---|---|
-| v1.0 | 2026-11-13 | 初始版本 | 依政策法规解读型事件触发 / 年度台账复盘模板实例化；承接原 `prompt-politics-law-update.md` 的触发器与章节更新要点，改按事件触发 + 年度台账复盘节拍组织 |
+| v1.0 | 2026-11-13 | 初始版本 | 依政策法规解读型事件触发 / 年度台账复盘模板实例化；承接原 `prompt-politics-law-update.md` 的触发器与章节更新要点 |
+| v1.1 | 2026-12-01 | 节拍统一 | 月更必出：每月产出当月报告；事件触发解读并入当月报告；「年度台账复盘」独立节拍废止 |

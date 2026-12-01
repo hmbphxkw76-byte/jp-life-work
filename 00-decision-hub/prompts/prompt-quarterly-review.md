@@ -1,7 +1,7 @@
-# 赴日决策仪表盘 · 季度复核提示词（职业就业调研型）
+# 赴日决策仪表盘 · 月度复核提示词（职业就业调研型）
 
-> **用途**：按季度复核节拍（含事件触发）更新 `00-decision-hub` 的五问仪表盘：重估五问判定、暴露新增缺失、更新触发器状态与决策支持件套。
-> **产出**：季度报告落盘 `{{OUTPUT_PATH}}`（`reports/{{YYYY-MM}}-decision-hub.md`）+ 同名 HTML。
+> **用途**：按月更节拍（含事件触发）更新 `00-decision-hub` 的五问仪表盘：重估五问判定、暴露新增缺失、更新触发器状态与决策支持件套。
+> **产出**：月更当月报告落盘 `{{OUTPUT_PATH}}`（`reports/{{YYYY-MM}}-decision-hub.md`）+ 同名 HTML；无实质更新时正文标注「本期无更新」。
 >
 > **继承声明（四层体系）**：本文件 = [通用基座](../../engine/report_templates/prompt-generic-base.md) × [监测报告通用规范](../../engine/report_templates/monitoring-common-spec.md) × [周期更新类型模板（职业就业调研型）](../../engine/report_templates/employment-research/prompt-update-template.md) × [业务专属配置](./business-config.md)。冲突优先级：**本文件 ＞ 类型模板 ＞ 通用基座 ＞ 通用规范**。
 
@@ -11,8 +11,8 @@
 
 ```
 {{CURRENT_DATE}}         = 本次执行日期，格式 YYYY-MM-DD
-{{CADENCE}}              = 季（季度复核）/ 事件触发
-{{PREVIOUS_REPORT_PATH}} = 上一期季度报告路径
+{{CADENCE}}              = 月（每月收敛复核）/ 事件触发
+{{PREVIOUS_REPORT_PATH}} = 上一期报告路径
 {{BASELINE_REPORT_PATH}} = reports/2026-11-decision-hub.md
 {{REGISTRY_PATH}}        = data/decision_hub_registry.md
 {{OUTPUT_PATH}}          = reports/{{YYYY-MM}}-decision-hub.md

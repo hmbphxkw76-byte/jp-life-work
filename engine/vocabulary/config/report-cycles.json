@@ -1,13 +1,35 @@
 {
-  "schema_version": "1.0",
-  "updated": "2026-11-18",
-  "comment": "报告周期策略：月/季/年三档保留与展示窗口。keep_months=保留月数（超期移入 archives/）；default_months=默认展示月数（超出折叠进「更多」，等于 keep 时完整展示）。周期归属由 engine/tools/report_cycles.py 按主题 business-config / prompts 自动识别；overrides 可按主题目录名（如 13-regional-info）显式覆盖，便于扩展。",
-  "baseline_period": "2026-11",
-  "next_baseline_period": "2026-12",
+  "schema_version": "1.1",
+  "updated": "2026-12-01",
+  "comment": "报告周期策略：2026-12 起全主题「月更必出当月报告」，overrides 强制 primary=monthly，保留 / 展示采用月度窗口（18 / 6）。baseline_period 为环比基准。周期归属自动识别（report_cycles.detect_cycle_in）仍保留，但 overrides 优先；季 / 年归档语义自 2026-12 起停用。",
+  "baseline_period": "2026-12",
+  "next_baseline_period": "2027-01",
   "policy": {
     "monthly": { "keep_months": 18, "default_months": 6, "label": "月度" },
     "quarterly": { "keep_months": 24, "default_months": 24, "label": "季度" },
     "annual": { "keep_months": 60, "default_months": 60, "label": "年度" }
   },
-  "overrides": {}
+  "overrides": {
+    "00-decision-hub": { "primary": "monthly" },
+    "01-ssw-driver": { "primary": "monthly" },
+    "02-career-driver": { "primary": "monthly" },
+    "03-career-management": { "primary": "monthly" },
+    "04-industry-logistics": { "primary": "monthly" },
+    "05-industry-autonomous": { "primary": "monthly" },
+    "06-industry-technology": { "primary": "monthly" },
+    "07-economy-finance": { "primary": "monthly" },
+    "08-visa-immigration": { "primary": "monthly" },
+    "09-politics-law": { "primary": "monthly" },
+    "10-education-qualification": { "primary": "monthly" },
+    "11-language-japanese": { "primary": "monthly" },
+    "12-culture-life": { "primary": "monthly" },
+    "13-regional-info": { "primary": "monthly" },
+    "14-life-operations": { "primary": "monthly" },
+    "15-health-wellbeing": { "primary": "monthly" },
+    "16-exit-transition-return": { "primary": "monthly" },
+    "17-migration-compliance": { "primary": "monthly" },
+    "18-family-parenting": { "primary": "monthly" },
+    "19-safety-disaster": { "primary": "monthly" },
+    "20-overseas-china": { "primary": "monthly" }
+  }
 }

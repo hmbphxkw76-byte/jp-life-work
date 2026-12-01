@@ -1,6 +1,6 @@
 # 赴日决策仪表盘 · 报告操作指引（Agent 可执行版）
 
-> **适用范围**：`00-decision-hub` 的季度复核 / 事件触发复核 / 落地清单 / 定居地档案。
+> **适用范围**：`00-decision-hub` 的月度复核 / 事件触发复核 / 落地清单 / 定居地档案。
 > **单一事实源**：业务参数以 [prompts/business-config.md](./prompts/business-config.md) 为准；事实与数据一律引用 01–20 主题报告 / 登记册。
 
 ---
@@ -13,7 +13,7 @@
 |---|---|
 | 业务参数 | `00-decision-hub/prompts/business-config.md` |
 | 指标登记册（状态 / 引用 / 缺失） | `00-decision-hub/data/decision_hub_registry.md` |
-| 季度复核报告 | `00-decision-hub/reports/{{YYYY-MM}}-<slug>.md` |
+| 月度复核报告 | `00-decision-hub/reports/{{YYYY-MM}}-<slug>.md` |
 | 落地清单 | `00-decision-hub/reports/{{YYYY-MM}}-decision-hub.md` |
 | 定居地档案 | `00-decision-hub/reports/{{YYYY-MM}}-decision-hub.md` |
 | 个人参数档案 | `00-decision-hub/data/personal_profile.md` |
@@ -32,10 +32,10 @@ python engine/tools/lint_reports.py
 
 ---
 
-## 1. 季度复核
+## 1. 月度复核
 
-- **入口**：按[业务配置第六节](./prompts/business-config.md)的触发器判定；无触发不启动。
-- **运行变量**：`{{CADENCE}}` = 季；`{{OUTPUT_PATH}}` = `reports/{{YYYY-MM}}-<slug>.md`。
+- **入口**：按[业务配置第六节](./prompts/business-config.md)的触发器判定；月更照常产出当月报告，无触发时正文标注「本期无更新」。
+- **运行变量**：`{{CADENCE}}` = 月；`{{OUTPUT_PATH}}` = `reports/{{YYYY-MM}}-<slug>.md`。
 - **执行步骤**：
   1. 读取 01–20 各主题最新一期报告 / 登记册；
   2. 逐项刷新五问（结论 / 来源 / 缺失）；

@@ -1,6 +1,6 @@
 # 医疗·健康·心理 · 报告操作指引（Agent 可执行版）
 
-> **适用范围**：`15-health-wellbeing` 的基线 / 季度复核 / 事件触发。
+> **适用范围**：`15-health-wellbeing` 的基线 / 月度复核（月更必出）/ 事件触发。
 > **单一事实源**：业务参数以 [prompts/business-config.md](./prompts/business-config.md) 为准。
 
 ---
@@ -26,10 +26,10 @@ python engine/tools/lint_reports.py
 - 现状：`reports/2026-11-health-wellbeing.md` v1.0（数据基准 2026-11-14）。
 - 重启仅限：①灾难恢复；②结构重排（须留痕）。
 
-## 3. 季度复核 / 事件触发
+## 3. 月度复核（月更必出）/ 事件触发
 
 - 入口：[prompt-update.md](./prompts/prompt-update.md)。
-- 触发器：见[业务配置第七节](./prompts/business-config.md)；无触发不启动。
+- 触发器：见[业务配置第七节](./prompts/business-config.md)；月更照常产出当月报告，无触发时正文标注「本期无更新」，不得虚构变化。
 - 输出：`reports/{{YYYY-MM}}-<slug>.md` 或 `reports/{{YYYY-MM}}-<slug>.md`。
 - 验证：`lint_reports.py` + `classify_reports.py`。
 
@@ -57,6 +57,7 @@ python engine/tools/audit_pipeline.py --submit --report <报告相对路径>
 | 版本 | 日期 | 变更 | 说明 |
 |---|---|---|---|
 | v1.0 | 2026-11-14 | 初始版本 | 建立操作指引 |
+| v1.1 | 2026-12-01 | 节拍统一 | 月更必出：每月产出当月报告；无实质更新标注「本期无更新」 |
 
 ## 语义指标人工核验清单
 
