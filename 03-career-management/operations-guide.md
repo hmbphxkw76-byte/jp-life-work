@@ -38,7 +38,7 @@ python engine/tools/lint_reports.py      # 报告内容校验，期望：0 错�
 并人工确认三点：
 
 1. 基线报告 `reports/2026-11-career-management.md` + 同名 HTML 存在（周期更新的对比锚，缺失则先走第 5 节灾难恢复）。
-2. 上期同周期报告存在（首期季度除外），路径记入 `{{PREVIOUS_REPORT_PATH}}`。
+2. 上期同周期报告存在（首期除外），路径记入 `{{PREVIOUS_REPORT_PATH}}`。
 3. 对应周期提示词存在，且继承声明指向 [engine/report_templates/employment-research/](../engine/report_templates/employment-research/)。
 
 ---
@@ -87,7 +87,7 @@ python engine/tools/lint_reports.py
 ### 2.1 启动入口与前置条件
 
 - 入口：[prompt-update.md](./prompts/prompt-update.md)（`{{CADENCE}}` = 月）
-- 前置条件：通用前置检查通过；季度触发器确认（运送事业管理者讲习 / 资格制度变化、目标企业采用条件变化、2024 年問題对策下的管理岗职责变化、个人晋升里程碑，见[业务配置第七节](./prompts/business-config.md)）。**月更必出：本轮照常产出当月报告；无触发时正文标注「本期无更新」，不得虚构变化。**
+- 前置条件：通用前置检查通过；事件触发器确认（运送事业管理者讲习 / 资格制度变化、目标企业采用条件变化、2024 年問題对策下的管理岗职责变化、个人晋升里程碑，见[业务配置第七节](./prompts/business-config.md)）。**月更必出：本轮照常产出当月报告；无触发时正文标注「本期无更新」，不得虚构变化。**
 
 ### 2.2 运行变量（必填）
 

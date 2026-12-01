@@ -27,7 +27,7 @@
 
 ## 一、节拍与触发
 
-季度为市场指标监测型的主研判节拍（见[季度类型模板第一节](../../engine/report_templates/market-monitoring/prompt-quarterly-analysis-template.md)）：
+季度专项自 2026-12 起并入月度报告执行（方法参考，见[季度类型模板第一节](../../engine/report_templates/market-monitoring/prompt-quarterly-analysis-template.md)）：
 
 - **全景研判**：覆盖业务配置声明的全部维度（地域选择 7 维 + 公共服务差异），逐维交叉核验统计来源，区分并列表述不同统计口径。
 - **触发器**（[业务配置第七节](./business-config.md)「季度」）：地域生活支援制度变化（自治体）；医师数等医疗·教育资源统计年度发布（厚労省 / 文科省）。**无触发 → 降级为核验 / 收敛型轻运行。**
@@ -50,7 +50,7 @@
 
 ## 四、基线锚定与防回退
 
-- 读取 `{{PREVIOUS_REPORT_PATH}}`（首期季度为空）与 `{{BASELINE_REPORT_PATH}}`，继承结构与全部已核实结论。
+- 读取 `{{PREVIOUS_REPORT_PATH}}`（首期为空）与 `{{BASELINE_REPORT_PATH}}`，继承结构与全部已核实结论。
 - 逐条继承「已修正事实清单」，产生修正后追加（格式见[通用基座第五节](../../engine/report_templates/prompt-generic-base.md)）；严禁重新引入已被推翻的说法；无来源不得入清单。
 - 与首期基线的偏离逐项说明（复核确认 / 修订 / 结构性 / 版本修正 / 无新期）；「零偏离」须解释含义。
 

@@ -1,7 +1,7 @@
 # 09 政策更新日志
 <!-- updated: 2026-11-14 | 拆分自 reports/2026-11-visa-immigration.md 附录「09 政策更新日志」 -->
 
-> 用途：按时间倒序记录签证·在留相关制度变化与本次调研结论，供定期（建议每季度）核对官方公告后追加。
+> 用途：按时间倒序记录签证·在留相关制度变化与本次调研结论，供定期（建议每月）核对官方公告后追加。
 >
 > **边界**：活值查 [data/visa_immigration_indicator_registry.md](../data/visa_immigration_indicator_registry.md)；跨主题边界与归属见文末「关联」。
 

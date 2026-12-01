@@ -12,7 +12,7 @@
 ```
 {{CURRENT_DATE}}         = 本次执行日期，格式 YYYY-MM-DD
 {{CADENCE}}              = 月 / 季 / 年（按本次节拍填写）
-{{PREVIOUS_REPORT_PATH}} = 上一期同周期报告路径（首期季度为空，仅锚定基线）
+{{PREVIOUS_REPORT_PATH}} = 上一期同周期报告路径（首期为空，仅锚定基线）
 {{BASELINE_REPORT_PATH}} = reports/{{YYYY-MM}}-<slug>.md
 {{REGISTRY_PATH}}        = data/language_indicator_registry.md
 {{OUTPUT_PATH}}          = reports/{{YYYY-MM}}-<slug>.md 或 reports/{{YYYY-MM}}-<slug>.md
@@ -62,7 +62,7 @@
 
 ## 四、基线锚定与防回退
 
-- 读取 `{{PREVIOUS_REPORT_PATH}}`（首期季度为空）与 `{{BASELINE_REPORT_PATH}}`，继承结构与全部已核实结论。
+- 读取 `{{PREVIOUS_REPORT_PATH}}`（首期为空）与 `{{BASELINE_REPORT_PATH}}`，继承结构与全部已核实结论。
 - 逐条继承「已修正事实清单」，产生修正后追加（格式见[通用基座第五节](../../engine/report_templates/prompt-generic-base.md)）；严禁重新引入已被推翻的说法；无来源不得入清单。
 - 考试费用 / 日程类修正统一记入 01-ssw-driver 最新报告文首清单；本主题学习计划类修正追加于本主题清单，只读同步考试类修正。
 

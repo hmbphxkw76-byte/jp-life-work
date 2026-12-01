@@ -6,7 +6,7 @@
 | 报告 | 主题 | 期间 | 类型 | 内容指纹 | 审计状态 | 审计编号 |
 |---|---|---|---|---|---|---|
 | [00-decision-hub/reports/2026-11-decision-hub.md](../../../00-decision-hub/reports/2026-11-decision-hub.md) | 00-decision-hub | 2026-11 | employment-research | `sha256:72951e74ef68` | audited | AUD-202611-014 |
-| [00-decision-hub/reports/2026-12-decision-hub.md](../../../00-decision-hub/reports/2026-12-decision-hub.md) | 00-decision-hub | 2026-12 | employment-research | `sha256:d08324975a64` | audited | AUD-202612-007 |
+| [00-decision-hub/reports/2026-12-decision-hub.md](../../../00-decision-hub/reports/2026-12-decision-hub.md) | 00-decision-hub | 2026-12 | employment-research | `sha256:b6f7bdbfac84` | audited | AUD-202612-022 |
 | [01-ssw-driver/reports/2026-11-ssw-driver.md](../../../01-ssw-driver/reports/2026-11-ssw-driver.md) | 01-ssw-driver | 2026-11 | employment-research | `sha256:5148eb9e5a55` | audited | AUD-202611-003 |
 | [01-ssw-driver/reports/2026-12-ssw-driver.md](../../../01-ssw-driver/reports/2026-12-ssw-driver.md) | 01-ssw-driver | 2026-12 | employment-research | `sha256:f2a513d78764` | audited | AUD-202612-002 |
 | [02-career-driver/reports/2026-11-career-driver.md](../../../02-career-driver/reports/2026-11-career-driver.md) | 02-career-driver | 2026-11 | employment-research | `sha256:6e2e6de89478` | audited | AUD-202611-013 |
@@ -14,11 +14,11 @@
 | [03-career-management/reports/2026-11-career-management.md](../../../03-career-management/reports/2026-11-career-management.md) | 03-career-management | 2026-11 | employment-research | `sha256:3277ea469b8c` | audited | AUD-202611-004 |
 | [03-career-management/reports/2026-12-career-management.md](../../../03-career-management/reports/2026-12-career-management.md) | 03-career-management | 2026-12 | employment-research | `sha256:9fea62434794` | audited | AUD-202612-009 |
 | [04-industry-logistics/reports/2026-11-industry-logistics.md](../../../04-industry-logistics/reports/2026-11-industry-logistics.md) | 04-industry-logistics | 2026-11 | industry-research | `sha256:a0716aa5ac85` | audited | AUD-202611-020 |
-| [04-industry-logistics/reports/2026-12-industry-logistics.md](../../../04-industry-logistics/reports/2026-12-industry-logistics.md) | 04-industry-logistics | 2026-12 | industry-research | `sha256:313b0820c285` | audited | AUD-202612-003 |
+| [04-industry-logistics/reports/2026-12-industry-logistics.md](../../../04-industry-logistics/reports/2026-12-industry-logistics.md) | 04-industry-logistics | 2026-12 | industry-research | `sha256:500c0739b78e` | audited | AUD-202612-007 |
 | [05-industry-autonomous/reports/2026-11-industry-autonomous.md](../../../05-industry-autonomous/reports/2026-11-industry-autonomous.md) | 05-industry-autonomous | 2026-11 | industry-research | `sha256:40e72b0718d2` | audited | AUD-202611-010 |
-| [05-industry-autonomous/reports/2026-12-industry-autonomous.md](../../../05-industry-autonomous/reports/2026-12-industry-autonomous.md) | 05-industry-autonomous | 2026-12 | industry-research | `sha256:0f280b4ad42d` | audited | AUD-202612-004 |
+| [05-industry-autonomous/reports/2026-12-industry-autonomous.md](../../../05-industry-autonomous/reports/2026-12-industry-autonomous.md) | 05-industry-autonomous | 2026-12 | industry-research | `sha256:b87204a12059` | audited | AUD-202612-003 |
 | [06-industry-technology/reports/2026-11-industry-technology.md](../../../06-industry-technology/reports/2026-11-industry-technology.md) | 06-industry-technology | 2026-11 | industry-research | `sha256:718e79632714` | audited | AUD-202611-007 |
-| [06-industry-technology/reports/2026-12-industry-technology.md](../../../06-industry-technology/reports/2026-12-industry-technology.md) | 06-industry-technology | 2026-12 | industry-research | `sha256:326dfe31cb30` | audited | AUD-202612-005 |
+| [06-industry-technology/reports/2026-12-industry-technology.md](../../../06-industry-technology/reports/2026-12-industry-technology.md) | 06-industry-technology | 2026-12 | industry-research | `sha256:cae2d7613654` | audited | AUD-202612-004 |
 | [07-economy-finance/reports/2026-11-economy-finance.md](../../../07-economy-finance/reports/2026-11-economy-finance.md) | 07-economy-finance | 2026-11 | employment-research | `sha256:73f45ed41670` | audited | AUD-202611-017 |
 | [07-economy-finance/reports/2026-12-economy-finance.md](../../../07-economy-finance/reports/2026-12-economy-finance.md) | 07-economy-finance | 2026-12 | employment-research | `sha256:01b058c0caed` | audited | AUD-202612-010 |
 | [08-visa-immigration/reports/2026-11-visa-immigration.md](../../../08-visa-immigration/reports/2026-11-visa-immigration.md) | 08-visa-immigration | 2026-11 | policy-analysis | `sha256:86a37ccadbc0` | audited | AUD-202611-018 |

@@ -17,7 +17,7 @@
 | 01 | [01-logistics-overview.md](01-logistics-overview.md) | 28 兆円/229 万人规模、6.2 万家二元结构、政策方向、对个人路线的含义 |
 | 02 | [02-growth-segments.md](02-growth-segments.md) | 四大增长赛道与个人优先级排序 |
 | 03 | [03-automation-trends.md](03-automation-trends.md) | 自动驾驶卡车时间表、仓储自动化、岗位影响矩阵与对策 |
-| 04 | [04-data-tracking.md](04-data-tracking.md) | 季度扫描清单、核心指标看板、判断更新日志 |
+| 04 | [04-data-tracking.md](04-data-tracking.md) | 月度扫描清单、核心指标看板、判断更新日志 |
 
 ## 关联目录
 
@@ -29,7 +29,7 @@
 
 ## 使用约定
 
-- 04-行业数据跟踪 每季度扫描一次；数据变化影响决策时写入"判断更新日志"。
+- 04-行业数据跟踪 每月扫描一次；数据变化影响决策时写入"判断更新日志"。
 - 编号 01–04 与报告登记册指标、触发器映射保持一一对应，不重排、不改号。
 - 活值查 [data/logistics_industry_indicator_registry.md](../data/logistics_industry_indicator_registry.md)，正文不硬编码。
 

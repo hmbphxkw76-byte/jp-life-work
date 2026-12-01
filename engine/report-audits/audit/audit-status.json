@@ -1,6 +1,6 @@
 {
   "version": "v1.4",
-  "updated": "2026-12-01T11:24:40+00:00",
+  "updated": "2026-12-01T12:04:51+00:00",
   "reports": {
     "00-decision-hub/reports/2026-11-decision-hub.md": {
       "state": "audited",
@@ -180,35 +180,35 @@
     },
     "00-decision-hub/reports/2026-12-decision-hub.md": {
       "state": "audited",
-      "audit_id": "AUD-202612-007",
-      "finalized_at": "2026-12-01T05:33:03+00:00",
-      "content_hash": "sha256:d08324975a64cf029b5d76dec7757faa9edb3dc8c0d03a04bd895e8675ff8a9d",
-      "html_hash": "sha256:cc6a3a16ff28177e6cbd401299a46a0a83eb6f978fd4829f1e9fed7e86f65685",
-      "last_seq": 1650
+      "audit_id": "AUD-202612-022",
+      "finalized_at": "2026-12-01T12:04:39+00:00",
+      "content_hash": "sha256:b6f7bdbfac84bbc20b7defe4ba7c79bf29a6d9318ed470de2e3428d30f60822d",
+      "html_hash": "sha256:b511a0280c3851d69c0cc6259dfa652f235c7fcff34f41b5a86807581d452075",
+      "last_seq": 1676
     },
     "04-industry-logistics/reports/2026-12-industry-logistics.md": {
       "state": "audited",
-      "audit_id": "AUD-202612-003",
-      "finalized_at": "2026-12-01T04:47:11+00:00",
-      "content_hash": "sha256:313b0820c28585f4a22e93bda9b6229b34df14a6278375e4da0a398d7d9e5fba",
-      "html_hash": "sha256:b5068e8dd2800761cd615545d8987a02596a25aed7370e9346aafbef3f203d3f",
-      "last_seq": 1651
+      "audit_id": "AUD-202612-007",
+      "finalized_at": "2026-12-01T12:04:39+00:00",
+      "content_hash": "sha256:500c0739b78e521e730afd8a73ee65101b7670412f2cd49feb7bf3f88ffe16a9",
+      "html_hash": "sha256:020a916cef6b08ddb4b5b687a18f592dc49fc8864700785e68d4ba7256df47f2",
+      "last_seq": 1677
     },
     "05-industry-autonomous/reports/2026-12-industry-autonomous.md": {
       "state": "audited",
-      "audit_id": "AUD-202612-004",
-      "finalized_at": "2026-12-01T04:48:24+00:00",
-      "content_hash": "sha256:0f280b4ad42d858ae122ae34e0c9a3569380bc12553191fb72afad676aa4fb94",
-      "html_hash": "sha256:a640d3426b693b023e97465708aaa76dc0d94816007c580e58ec3748c07d8aff",
-      "last_seq": 1652
+      "audit_id": "AUD-202612-003",
+      "finalized_at": "2026-12-01T12:04:39+00:00",
+      "content_hash": "sha256:b87204a120593c645b6ba95a0d251ae1bf4e201f8a166f62fcf57d653a1df579",
+      "html_hash": "sha256:611c098a47c038766cb30cdd1f483fec27120b0e41c23d411928309044887231",
+      "last_seq": 1678
     },
     "06-industry-technology/reports/2026-12-industry-technology.md": {
       "state": "audited",
-      "audit_id": "AUD-202612-005",
-      "finalized_at": "2026-12-01T04:48:53+00:00",
-      "content_hash": "sha256:326dfe31cb30a3f3372c3661b29e69371456d6c7b3579a5a1844d23669334179",
-      "html_hash": "sha256:890b907f8dcab295d495eecb78b58b14e895ef80c05d58e02943b0154a7182c3",
-      "last_seq": 1653
+      "audit_id": "AUD-202612-004",
+      "finalized_at": "2026-12-01T12:04:39+00:00",
+      "content_hash": "sha256:cae2d76136544e859c6bf0cef5b5c578c9b302e07c2d03b884fabd050343664c",
+      "html_hash": "sha256:ae6b554e4841862fee5fb62274170e78ff3bfe7c553be7ad66c49ee9be782955",
+      "last_seq": 1679
     },
     "19-safety-disaster/reports/2026-12-safety-disaster.md": {
       "state": "audited",
