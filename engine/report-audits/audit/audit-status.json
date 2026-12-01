@@ -1,6 +1,6 @@
 {
   "version": "v1.4",
-  "updated": "2026-12-01T04:52:53+00:00",
+  "updated": "2026-12-01T05:33:03+00:00",
   "reports": {
     "00-decision-hub/reports/2026-11-decision-hub.md": {
       "state": "audited",
@@ -180,11 +180,11 @@
     },
     "00-decision-hub/reports/2026-12-decision-hub.md": {
       "state": "audited",
-      "audit_id": "AUD-202612-002",
-      "finalized_at": "2026-12-01T03:42:13+00:00",
-      "content_hash": "sha256:fb52ceb87ea769f83508c39be6118f8d9a3b1601884a01fb6d25163b1e8f7071",
-      "html_hash": "sha256:c906af43fd8d75a42fd231eeab6854f11015b41d5cbbf5eb0d75ddd638818eea",
-      "last_seq": 1536
+      "audit_id": "AUD-202612-007",
+      "finalized_at": "2026-12-01T05:33:03+00:00",
+      "content_hash": "sha256:d08324975a64cf029b5d76dec7757faa9edb3dc8c0d03a04bd895e8675ff8a9d",
+      "html_hash": "sha256:6ca8b48b54517363194c55ae37a11f54546217990ea5718d52e38fba9836b8d7",
+      "last_seq": 1559
     },
     "04-industry-logistics/reports/2026-12-industry-logistics.md": {
       "state": "audited",
