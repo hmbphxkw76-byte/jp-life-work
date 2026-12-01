@@ -23,7 +23,7 @@
 
 ## 三、阶段 4 的行动映射
 
-1. 每季度扫一次国交省白書・モビリティ・ロードマップ更新 → 记入 [04-行业数据跟踪](04-data-tracking.md)
+1. 每月扫一次国交省白書・モビリティ・ロードマップ更新 → 记入 [04-行业数据跟踪](04-data-tracking.md)
 2. 关注自己公司导入的系统（WMS/TMS/ドラレコ数据）——**在公司内成为"会用新系统的人"** 是零成本的第一步
 3. 技术路线与技能清单 → [05-industry-autonomous](../../05-industry-autonomous/reports/2026-11-industry-autonomous.html)、[06-industry-technology](../../06-industry-technology/reports/2026-11-industry-technology.html)
 

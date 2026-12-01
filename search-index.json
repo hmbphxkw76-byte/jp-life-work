@@ -5,7 +5,7 @@
       "topic": "00-decision-hub",
       "topic_name": "赴日决策仪表盘",
       "type": "employment-research",
-      "title": "赴日决策仪表盘 · 2026-12 季度复核报告",
+      "title": "赴日决策仪表盘 · 2026-12 月度报告",
       "period": "2026-12",
       "path": "00-decision-hub/reports/2026-12-decision-hub.html",
       "keywords": [
@@ -298,7 +298,7 @@
       "topic": "04-industry-logistics",
       "topic_name": "物流行业",
       "type": "industry-research",
-      "title": "日本物流行业 · 2026-12 年度报告（年度刷新）",
+      "title": "日本物流行业 · 2026-12 月度报告",
       "period": "2026-12",
       "path": "04-industry-logistics/reports/2026-12-industry-logistics.html",
       "keywords": [
@@ -370,7 +370,7 @@
       "topic": "05-industry-autonomous",
       "topic_name": "自动驾驶与自动化",
       "type": "industry-research",
-      "title": "日本自动驾驶与自动化 · 2026-12 年度报告（年度刷新）",
+      "title": "日本自动驾驶与自动化 · 2026-12 月度报告",
       "period": "2026-12",
       "path": "05-industry-autonomous/reports/2026-12-industry-autonomous.html",
       "keywords": [
@@ -442,7 +442,7 @@
       "topic": "06-industry-technology",
       "topic_name": "技术行业",
       "type": "industry-research",
-      "title": "日本技术与数字化 · 2026-12 年度报告（年度刷新）",
+      "title": "日本技术与数字化 · 2026-12 月度报告",
       "period": "2026-12",
       "path": "06-industry-technology/reports/2026-12-industry-technology.html",
       "keywords": [
@@ -1900,7 +1900,7 @@
       "keywords": [
         "物流行业",
         "一、核心指标看板",
-        "二、季度扫描清单（每季度 1 次，勾选后填日期）",
+        "二、月度扫描清单（每月 1 次，勾选后填日期）",
         "三、数据记录区（倒序追加）",
         "四、判断更新日志",
         "关联"
@@ -2303,7 +2303,7 @@
         "三、地方自治体层面（与 12-regional 联动）",
         "政党移民政策光谱（政策环境信号源）",
         "外国人权利动向观察点",
-        "四、跟踪清单（每季度）",
+        "四、跟踪清单（每月）",
         "关联"
       ]
     },

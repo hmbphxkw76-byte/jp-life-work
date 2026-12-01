@@ -28,7 +28,7 @@
 
 ## 使用约定
 
-- 每季度核对实证进展并更新 [04-industry-logistics · 04 行业数据跟踪](../../04-industry-logistics/handbook/04-data-tracking.md)。
+- 每月核对实证进展并更新 [04-industry-logistics · 04 行业数据跟踪](../../04-industry-logistics/handbook/04-data-tracking.md)。
 - 本文的岗位时间表判断若与最新政策冲突，以最新为准并在数据跟踪文件记录。
 - 编号 01–04 与报告登记册指标、触发器映射保持一一对应，不重排、不改号。
 - 活值查 [data/autonomous_automation_indicator_registry.md](../data/autonomous_automation_indicator_registry.md)，正文不硬编码。

@@ -55,7 +55,7 @@
 
 ## 六、跟踪动作
 
-- 每季度：モビリティ・ロードマップ改订、新東名实证区间扩大新闻 → [04-industry-logistics](../../04-industry-logistics/handbook/04-data-tracking.md)
+- 每月：モビリティ・ロードマップ改订、新東名实证区间扩大新闻 → [04-industry-logistics](../../04-industry-logistics/handbook/04-data-tracking.md)
 - 关注词汇：遠隔監視・乗務員なし・中継輸送・レベル4運行許可
 
 ## 关联
