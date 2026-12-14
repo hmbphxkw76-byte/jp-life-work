@@ -353,6 +353,12 @@
       "result": "failure",
       "run_url": "https://github.com/hmbphxkw76-byte/jp-life-work/actions/runs/47812201675",
       "timestamp": "2026-12-07T11:54:23+00:00"
+    },
+    {
+      "phase": "info-quality",
+      "result": "failure",
+      "run_url": "https://github.com/hmbphxkw76-byte/jp-life-work/actions/runs/49348655590",
+      "timestamp": "2026-12-14T17:46:17+00:00"
     }
   ]
 }
