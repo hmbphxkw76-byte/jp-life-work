@@ -2,4 +2,4 @@
 # 运行依赖仍为 requirements.txt；本文件仅供 CI 与本地 lint 使用。
 # 完整锁定（含传递依赖）见 requirements-dev.lock，CI / 本地复现优先用 lock。
 ruff==0.17.5
-mypy==2.4.1
+mypy==2.5.0
